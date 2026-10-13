@@ -1,14 +1,21 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
 
-import com.destroystokyo.paper.event.player.PlayerElytraBoostEvent;
-import com.destroystokyo.paper.event.player.PlayerLaunchProjectileEvent;
 import io.papermc.paper.event.player.PlayerInventorySlotChangeEvent;
 import io.papermc.paper.event.server.ServerResourcesReloadedEvent;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerAdvancementDoneEvent;
+
 import xland.mcmod.neospeedzero.NeoSpeedLifecycle;
 import xland.mcmod.neospeedzero.itemext.ItemExtensions;
+
+import com.destroystokyo.paper.event.player.PlayerElytraBoostEvent;
+import com.destroystokyo.paper.event.player.PlayerLaunchProjectileEvent;
 
 public final class NeoSpeedBukkitListener implements Listener {
     NeoSpeedBukkitListener() {}

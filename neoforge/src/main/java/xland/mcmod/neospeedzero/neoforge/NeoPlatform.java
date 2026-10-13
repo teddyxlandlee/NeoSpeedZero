@@ -1,6 +1,12 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.neoforge;
 
 import net.neoforged.fml.ModList;
+
 import xland.mcmod.neospeedzero.neoforge.event.PlatformEventsNeoForge;
 import xland.mcmod.neospeedzero.neoforge.network.PlatformNetworkNeoForge;
 import xland.mcmod.neospeedzero.util.PlatformAPI;

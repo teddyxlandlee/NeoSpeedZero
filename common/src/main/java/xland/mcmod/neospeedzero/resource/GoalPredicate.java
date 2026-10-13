@@ -1,8 +1,14 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.resource;
 
-import com.mojang.datafixers.util.Either;
-import com.mojang.serialization.Codec;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
+import java.util.Optional;
+import java.util.function.Function;
+import java.util.stream.Stream;
+
 import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.predicates.ItemPredicate;
 import net.minecraft.core.component.DataComponentPatch;
@@ -11,13 +17,15 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
-import org.jspecify.annotations.Nullable;
+
 import xland.mcmod.neospeedzero.NeoSpeedTranslations;
 import xland.mcmod.neospeedzero.record.SpeedrunChallenge;
 
-import java.util.Optional;
-import java.util.function.Function;
-import java.util.stream.Stream;
+import org.jspecify.annotations.Nullable;
+
+import com.mojang.datafixers.util.Either;
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 public sealed interface GoalPredicate permits GoalPredicate.OfItemPredicate, GoalPredicate.OfAdvancement {
     Optional<StatedIcon> icon();

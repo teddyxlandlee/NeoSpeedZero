@@ -1,19 +1,26 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.record.manager;
-
-import com.google.common.collect.ImmutableSet;
-import com.mojang.serialization.MapCodec;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
-import io.netty.buffer.ByteBuf;
-import net.minecraft.core.UUIDUtil;
-import net.minecraft.network.codec.ByteBufCodecs;
-import net.minecraft.network.codec.StreamCodec;
-import org.jetbrains.annotations.Contract;
-import org.jetbrains.annotations.UnmodifiableView;
 
 import java.util.LinkedHashSet;
 import java.util.Objects;
 import java.util.Set;
 import java.util.UUID;
+
+import net.minecraft.core.UUIDUtil;
+import net.minecraft.network.codec.ByteBufCodecs;
+import net.minecraft.network.codec.StreamCodec;
+
+import org.jetbrains.annotations.Contract;
+import org.jetbrains.annotations.UnmodifiableView;
+
+import com.google.common.collect.ImmutableSet;
+import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import io.netty.buffer.ByteBuf;
 
 public record SpeedrunPlayerInfo(UUID host, Set<UUID> participants) {
     public static final StreamCodec<ByteBuf, SpeedrunPlayerInfo> STREAM_CODEC = StreamCodec.composite(

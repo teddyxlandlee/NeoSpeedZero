@@ -1,12 +1,19 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero;
 
-import com.mojang.logging.LogUtils;
+import java.util.Optional;
+import java.util.UUID;
+
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.core.Holder;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
-import org.slf4j.Logger;
+
 import xland.mcmod.neospeedzero.api.NeoSpeedLifecycleEvents;
 import xland.mcmod.neospeedzero.api.SpeedrunStartupConfig;
 import xland.mcmod.neospeedzero.command.RecordReference;
@@ -20,8 +27,8 @@ import xland.mcmod.neospeedzero.util.event.ActionResult;
 import xland.mcmod.neospeedzero.util.event.PlatformEvents;
 import xland.mcmod.neospeedzero.view.ChallengeSnapshot;
 
-import java.util.Optional;
-import java.util.UUID;
+import com.mojang.logging.LogUtils;
+import org.slf4j.Logger;
 
 public final class NeoSpeedLifecycle {
     private NeoSpeedLifecycle() {}

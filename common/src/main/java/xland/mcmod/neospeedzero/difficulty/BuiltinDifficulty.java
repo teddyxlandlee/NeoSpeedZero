@@ -1,18 +1,25 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.difficulty;
+
+import java.util.Objects;
+import java.util.UUID;
+import java.util.function.Function;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.HoverEvent;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
-import org.jspecify.annotations.Nullable;
+
 import xland.mcmod.neospeedzero.NeoSpeedZero;
 import xland.mcmod.neospeedzero.itemext.ItemExtensions;
 import xland.mcmod.neospeedzero.record.SpeedrunRecord;
 
-import java.util.Objects;
-import java.util.UUID;
-import java.util.function.Function;
+import org.jspecify.annotations.Nullable;
 
 public enum BuiltinDifficulty implements SpeedrunDifficulty {
     NN(GiveItem.NONE, GiveItem.NONE, "empty", "Start From Zero"),

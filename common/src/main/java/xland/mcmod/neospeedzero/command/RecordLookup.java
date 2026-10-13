@@ -1,14 +1,21 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.command;
-
-import com.mojang.datafixers.util.Either;
-import net.minecraft.network.chat.Component;
-import net.minecraft.server.level.ServerPlayer;
-import xland.mcmod.neospeedzero.NeoSpeedTranslations;
-import xland.mcmod.neospeedzero.record.manager.RecordManager;
 
 import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
+
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
+
+import xland.mcmod.neospeedzero.NeoSpeedTranslations;
+import xland.mcmod.neospeedzero.record.manager.RecordManager;
+
+import com.mojang.datafixers.util.Either;
 
 record RecordLookup(String prefix) implements RecordReference {
     @Override

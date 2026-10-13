@@ -1,11 +1,19 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.mixin;
 
 import net.minecraft.server.MinecraftServer;
-import org.jspecify.annotations.NonNull;
-import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Unique;
+
 import xland.mcmod.neospeedzero.record.manager.NeoSpeedServer;
 import xland.mcmod.neospeedzero.record.manager.RecordManager;
+
+import org.jspecify.annotations.NonNull;
+
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 
 @Mixin(MinecraftServer.class)
 abstract class MinecraftServerMixin implements NeoSpeedServer {

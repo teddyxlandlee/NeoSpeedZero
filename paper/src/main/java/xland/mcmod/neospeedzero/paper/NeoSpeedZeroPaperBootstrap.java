@@ -1,14 +1,9 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
-
-import com.google.common.base.Preconditions;
-import io.papermc.paper.datapack.DatapackRegistrar;
-import io.papermc.paper.plugin.bootstrap.BootstrapContext;
-import io.papermc.paper.plugin.bootstrap.PluginBootstrap;
-import io.papermc.paper.plugin.bootstrap.PluginProviderContext;
-import io.papermc.paper.plugin.lifecycle.event.registrar.RegistrarEvent;
-import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
-import net.kyori.adventure.text.Component;
-import org.bukkit.plugin.java.JavaPlugin;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -17,6 +12,17 @@ import java.nio.file.StandardCopyOption;
 import java.util.Objects;
 import java.util.jar.Attributes;
 import java.util.jar.JarInputStream;
+
+import io.papermc.paper.datapack.DatapackRegistrar;
+import io.papermc.paper.plugin.bootstrap.BootstrapContext;
+import io.papermc.paper.plugin.bootstrap.PluginBootstrap;
+import io.papermc.paper.plugin.bootstrap.PluginProviderContext;
+import io.papermc.paper.plugin.lifecycle.event.registrar.RegistrarEvent;
+import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
+import org.bukkit.plugin.java.JavaPlugin;
+
+import com.google.common.base.Preconditions;
+import net.kyori.adventure.text.Component;
 
 @SuppressWarnings({"UnstableApiUsage", "unused"})
 public class NeoSpeedZeroPaperBootstrap implements PluginBootstrap {

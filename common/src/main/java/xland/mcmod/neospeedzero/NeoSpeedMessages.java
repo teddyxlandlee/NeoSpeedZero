@@ -1,3 +1,8 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero;
 
 import net.minecraft.ChatFormatting;
@@ -12,10 +17,12 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import org.jetbrains.annotations.ApiStatus;
+
 import xland.mcmod.neospeedzero.record.SpeedrunChallenge;
 import xland.mcmod.neospeedzero.record.SpeedrunRecord;
 import xland.mcmod.neospeedzero.util.TimeUtil;
+
+import org.jetbrains.annotations.ApiStatus;
 
 public final class NeoSpeedMessages {
     private NeoSpeedMessages() {}

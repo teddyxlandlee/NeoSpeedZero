@@ -1,19 +1,9 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
-
-import com.mojang.brigadier.builder.LiteralArgumentBuilder;
-import net.kyori.adventure.text.logger.slf4j.ComponentLogger;
-import net.minecraft.commands.CommandSourceStack;
-import net.minecraft.resources.Identifier;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.packs.resources.PreparableReloadListener;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.level.gamerules.GameRuleCategory;
-import org.bukkit.configuration.ConfigurationSection;
-import org.jetbrains.annotations.UnknownNullability;
-import xland.mcmod.neospeedzero.resource.SpeedrunGoal;
-import xland.mcmod.neospeedzero.resource.loader.SpeedrunGoalManager;
-import xland.mcmod.neospeedzero.util.event.Event;
-import xland.mcmod.neospeedzero.util.event.PlatformEvents;
 
 import java.util.Map;
 import java.util.Objects;
@@ -22,6 +12,25 @@ import java.util.function.Consumer;
 import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
+
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.resources.Identifier;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.packs.resources.PreparableReloadListener;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.gamerules.GameRuleCategory;
+
+import org.bukkit.configuration.ConfigurationSection;
+
+import xland.mcmod.neospeedzero.resource.SpeedrunGoal;
+import xland.mcmod.neospeedzero.resource.loader.SpeedrunGoalManager;
+import xland.mcmod.neospeedzero.util.event.Event;
+import xland.mcmod.neospeedzero.util.event.PlatformEvents;
+
+import org.jetbrains.annotations.UnknownNullability;
+
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import net.kyori.adventure.text.logger.slf4j.ComponentLogger;
 
 final class PaperEvents extends PlatformEvents {
     private PaperEvents() {}

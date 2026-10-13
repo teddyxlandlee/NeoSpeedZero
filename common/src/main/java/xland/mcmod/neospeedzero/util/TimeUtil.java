@@ -1,10 +1,17 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util;
 
+import java.time.Duration;
+
 import net.minecraft.network.chat.Component;
-import org.apache.commons.lang3.time.DurationFormatUtils;
+
 import xland.mcmod.neospeedzero.record.SpeedrunRecord;
 
-import java.time.Duration;
+import org.apache.commons.lang3.time.DurationFormatUtils;
 
 public final class TimeUtil {
     public static final long TICK_TO_NANOS = 50000000L;

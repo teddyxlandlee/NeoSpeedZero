@@ -1,16 +1,23 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util;
-
-import com.google.common.base.Preconditions;
-import com.mojang.logging.LogUtils;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
-import org.apache.commons.lang3.StringUtils;
-import org.slf4j.Logger;
-import xland.mcmod.enchlevellangpatch.api.EnchantmentLevelLangPatch;
 
 import java.time.Duration;
 import java.util.*;
 import java.util.function.Predicate;
+
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
+import xland.mcmod.enchlevellangpatch.api.EnchantmentLevelLangPatch;
+
+import com.google.common.base.Preconditions;
+import com.mojang.logging.LogUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.slf4j.Logger;
 
 @Environment(EnvType.CLIENT)
 @SuppressWarnings("ClassCanBeRecord")

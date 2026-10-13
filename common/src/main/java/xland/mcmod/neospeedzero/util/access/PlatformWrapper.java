@@ -1,17 +1,9 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util.access;
-
-import com.google.common.base.Preconditions;
-import net.minecraft.advancements.AdvancementHolder;
-import net.minecraft.advancements.AdvancementProgress;
-import net.minecraft.advancements.predicates.EnchantmentPredicate;
-import net.minecraft.core.component.predicates.EnchantmentsPredicate;
-import net.minecraft.nbt.CompoundTag;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.PlayerAdvancements;
-import net.minecraft.world.item.component.CustomData;
-import org.jspecify.annotations.NullMarked;
-import xland.mcmod.neospeedzero.record.manager.NeoSpeedServer;
-import xland.mcmod.neospeedzero.record.manager.RecordManager;
 
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandleProxies;
@@ -25,6 +17,22 @@ import java.util.Map;
 import java.util.WeakHashMap;
 import java.util.function.Function;
 import java.util.function.Supplier;
+
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.advancements.AdvancementProgress;
+import net.minecraft.advancements.predicates.EnchantmentPredicate;
+import net.minecraft.core.component.predicates.EnchantmentsPredicate;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.PlayerAdvancements;
+import net.minecraft.world.item.component.CustomData;
+
+import xland.mcmod.neospeedzero.record.manager.NeoSpeedServer;
+import xland.mcmod.neospeedzero.record.manager.RecordManager;
+
+import org.jspecify.annotations.NullMarked;
+
+import com.google.common.base.Preconditions;
 
 final class PlatformWrapper<T, R> implements Function<T, R> {
     private final WeakHashMap<T, R> map = new WeakHashMap<>();

@@ -1,15 +1,23 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.difficulty;
 
-import com.mojang.serialization.Codec;
-import com.mojang.serialization.DataResult;
+import java.util.Optional;
+
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
-import org.jetbrains.annotations.ApiStatus;
+
 import xland.mcmod.neospeedzero.api.SpeedrunDifficulties;
 import xland.mcmod.neospeedzero.record.SpeedrunRecord;
 
-import java.util.Optional;
+import org.jetbrains.annotations.ApiStatus;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.DataResult;
 
 public interface SpeedrunDifficulty {
     Codec<SpeedrunDifficulty> CODEC = Codec.lazyInitialized(() -> Identifier.CODEC.flatXmap(

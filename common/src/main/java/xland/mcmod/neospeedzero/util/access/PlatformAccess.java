@@ -1,13 +1,19 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util.access;
+
+import java.util.function.Function;
+import java.util.function.Supplier;
 
 import net.minecraft.core.component.predicates.EnchantmentsPredicate;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.PlayerAdvancements;
 import net.minecraft.world.item.component.CustomData;
-import xland.mcmod.neospeedzero.record.manager.NeoSpeedServer;
 
-import java.util.function.Function;
-import java.util.function.Supplier;
+import xland.mcmod.neospeedzero.record.manager.NeoSpeedServer;
 
 public final class PlatformAccess {
     private PlatformAccess() {}

@@ -44,7 +44,6 @@ subprojects {
                 "org.jetbrains.annotations|org.intellij.lang.annotations|org.jspecify",
                 ""
             )
-            expandWildcardImports()
             removeUnusedImports()
 
             licenseHeaderFile(rootProject.file("HEADER.txt"))

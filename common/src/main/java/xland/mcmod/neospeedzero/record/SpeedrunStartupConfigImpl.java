@@ -1,9 +1,16 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.record;
 
-import com.mojang.brigadier.exceptions.CommandSyntaxException;
-import com.mojang.brigadier.exceptions.DynamicCommandExceptionType;
+import java.util.List;
+import java.util.Objects;
+import java.util.UUID;
+
 import net.minecraft.resources.Identifier;
-import org.jetbrains.annotations.UnknownNullability;
+
 import xland.mcmod.neospeedzero.NeoSpeedTranslations;
 import xland.mcmod.neospeedzero.api.SpeedrunDifficulties;
 import xland.mcmod.neospeedzero.api.SpeedrunStartupConfig;
@@ -11,9 +18,10 @@ import xland.mcmod.neospeedzero.difficulty.SpeedrunDifficulty;
 import xland.mcmod.neospeedzero.resource.GoalPredicate;
 import xland.mcmod.neospeedzero.resource.SpeedrunGoal;
 
-import java.util.List;
-import java.util.Objects;
-import java.util.UUID;
+import org.jetbrains.annotations.UnknownNullability;
+
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.mojang.brigadier.exceptions.DynamicCommandExceptionType;
 
 public record SpeedrunStartupConfigImpl(
         @Override SpeedrunGoal.Holder goal,

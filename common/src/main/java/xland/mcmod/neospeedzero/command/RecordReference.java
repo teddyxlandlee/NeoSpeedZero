@@ -1,11 +1,18 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.command;
 
-import com.mojang.datafixers.util.Either;
+import java.util.UUID;
+
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
+
 import xland.mcmod.neospeedzero.record.manager.RecordManager;
 
-import java.util.UUID;
+import com.mojang.datafixers.util.Either;
 
 public sealed interface RecordReference permits
         RecordLookup, RecordLookup.Definite, RecordLookup.Failure, RecordLookup.PlayerBased {

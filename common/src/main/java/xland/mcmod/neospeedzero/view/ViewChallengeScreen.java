@@ -1,7 +1,12 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.view;
 
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
+import java.util.Arrays;
+
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.PageButton;
 import net.minecraft.client.renderer.RenderPipelines;
@@ -9,10 +14,13 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import net.minecraft.util.TriState;
 import net.minecraft.world.item.ItemStack;
-import org.jetbrains.annotations.UnknownNullability;
+
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import xland.mcmod.neospeedzero.NeoSpeedZero;
 
-import java.util.Arrays;
+import org.jetbrains.annotations.UnknownNullability;
 
 @Environment(EnvType.CLIENT)
 public class ViewChallengeScreen extends AbstractSlottedScreen {

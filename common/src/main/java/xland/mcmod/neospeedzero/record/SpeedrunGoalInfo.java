@@ -1,17 +1,25 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.record;
 
-import com.mojang.serialization.*;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
+import java.util.function.Function;
+import java.util.stream.Stream;
+
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.ComponentSerialization;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import org.jetbrains.annotations.ApiStatus;
+
 import xland.mcmod.neospeedzero.resource.SpeedrunGoal;
 
-import java.util.function.Function;
-import java.util.stream.Stream;
+import org.jetbrains.annotations.ApiStatus;
+
+import com.mojang.serialization.*;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 public interface SpeedrunGoalInfo {
     Identifier id();

@@ -1,12 +1,19 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero;
 
-import com.mojang.logging.LogUtils;
+import java.util.function.Predicate;
+
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.gamerules.GameRuleCategory;
-import org.slf4j.Logger;
+
 import xland.mcmod.neospeedzero.util.event.PlatformEvents;
 
-import java.util.function.Predicate;
+import com.mojang.logging.LogUtils;
+import org.slf4j.Logger;
 
 public final class NeoSpeedGameRules {
     private static final Predicate<? super MinecraftServer> PRE_announceSpeedruns;

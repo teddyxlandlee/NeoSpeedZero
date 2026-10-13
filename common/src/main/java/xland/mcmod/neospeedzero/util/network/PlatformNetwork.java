@@ -1,19 +1,28 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util.network;
 
-import io.netty.buffer.ByteBuf;
-import io.netty.buffer.Unpooled;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
+import java.util.Collection;
+import java.util.function.Consumer;
+
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.VarInt;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.server.level.ServerPlayer;
-import org.jspecify.annotations.NullMarked;
+
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import xland.mcmod.neospeedzero.util.PlatformAPI;
 
-import java.util.Collection;
-import java.util.function.Consumer;
+import org.jspecify.annotations.NullMarked;
+
+import io.netty.buffer.ByteBuf;
+import io.netty.buffer.Unpooled;
 
 @NullMarked
 public abstract class PlatformNetwork {

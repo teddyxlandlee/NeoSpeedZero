@@ -1,23 +1,32 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
-
-import io.netty.buffer.Unpooled;
-import net.kyori.adventure.key.Key;
-import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.Identifier;
-import net.minecraft.server.level.ServerPlayer;
-import org.bukkit.entity.Player;
-import org.jspecify.annotations.NullMarked;
-import org.jspecify.annotations.Nullable;
-import xland.mcmod.neospeedzero.util.network.PlatformNetwork;
-import xland.mcmod.neospeedzero.util.network.ServerToClientPayload;
 
 import java.util.Collection;
 import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import java.util.function.Consumer;
+
+import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import net.minecraft.resources.Identifier;
+import net.minecraft.server.level.ServerPlayer;
+
+import org.bukkit.entity.Player;
+
+import xland.mcmod.neospeedzero.util.network.PlatformNetwork;
+import xland.mcmod.neospeedzero.util.network.ServerToClientPayload;
+
+import org.jspecify.annotations.NullMarked;
+import org.jspecify.annotations.Nullable;
+
+import io.netty.buffer.Unpooled;
+import net.kyori.adventure.key.Key;
 
 @NullMarked
 final class PaperNetwork extends PlatformNetwork {

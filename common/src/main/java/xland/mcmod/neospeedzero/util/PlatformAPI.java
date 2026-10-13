@@ -1,8 +1,9 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util;
-
-import org.jetbrains.annotations.UnknownNullability;
-import xland.mcmod.neospeedzero.util.event.PlatformEvents;
-import xland.mcmod.neospeedzero.util.network.PlatformNetwork;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -12,6 +13,11 @@ import java.lang.invoke.MethodType;
 import java.util.List;
 import java.util.Objects;
 import java.util.ServiceLoader;
+
+import xland.mcmod.neospeedzero.util.event.PlatformEvents;
+import xland.mcmod.neospeedzero.util.network.PlatformNetwork;
+
+import org.jetbrains.annotations.UnknownNullability;
 
 public abstract class PlatformAPI {
     // From DurationLocalizer$LangPatchProber

@@ -1,5 +1,5 @@
 /*
  * NeoSpeedZero: load customizable datapack-driven speedrun goals.
- * Copyright (C) 2025-2026 teddyxlandlee
+ * Copyright (C) $YEAR teddyxlandlee
  * SPDX-License-Identifier: AGPL-3.0-only
  */

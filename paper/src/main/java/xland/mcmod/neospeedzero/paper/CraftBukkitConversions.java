@@ -1,15 +1,22 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
 
-import net.kyori.adventure.key.Key;
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
+
 import org.bukkit.craftbukkit.CraftRegistry;
 import org.bukkit.craftbukkit.advancement.CraftAdvancement;
 import org.bukkit.craftbukkit.entity.CraftPlayer;
 import org.bukkit.craftbukkit.inventory.CraftItemStack;
+
+import net.kyori.adventure.key.Key;
 
 final class CraftBukkitConversions {
     private CraftBukkitConversions() {}

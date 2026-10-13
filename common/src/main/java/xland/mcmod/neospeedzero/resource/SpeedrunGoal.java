@@ -1,7 +1,12 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.resource;
 
-import com.mojang.serialization.Codec;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
+import java.util.*;
+
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
@@ -13,14 +18,17 @@ import net.minecraft.server.dialog.body.DialogBody;
 import net.minecraft.server.dialog.input.SingleOptionInput;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
-import org.jetbrains.annotations.Unmodifiable;
+
 import xland.mcmod.neospeedzero.NeoSpeedTranslations;
 import xland.mcmod.neospeedzero.api.SpeedrunDifficulties;
 import xland.mcmod.neospeedzero.difficulty.SpeedrunDifficulty;
 import xland.mcmod.neospeedzero.record.SpeedrunGoalInfo;
 import xland.mcmod.neospeedzero.util.DialogUtil;
 
-import java.util.*;
+import org.jetbrains.annotations.Unmodifiable;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 public record SpeedrunGoal(ItemStackTemplate icon, Component display, List<GoalPredicate> predicates) {
     public static final Codec<SpeedrunGoal> CODEC = RecordCodecBuilder.create(instance -> instance.group(

@@ -1,14 +1,21 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.paper;
 
-import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import java.util.function.Supplier;
+
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
+
 import xland.mcmod.neospeedzero.NeoSpeedZero;
 
-import java.util.function.Supplier;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 
 public class NeoSpeedZeroPaper extends JavaPlugin {
     private static final NeoSpeedZeroPaper INSTANCE = new NeoSpeedZeroPaper();

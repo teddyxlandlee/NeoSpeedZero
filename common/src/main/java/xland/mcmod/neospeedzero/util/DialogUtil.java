@@ -1,6 +1,14 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.util;
 
-import com.mojang.serialization.JavaOps;
+import java.util.Collections;
+import java.util.List;
+import java.util.Optional;
+
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.dialog.CommonButtonData;
 import net.minecraft.server.dialog.CommonDialogData;
@@ -14,9 +22,7 @@ import net.minecraft.server.dialog.body.PlainMessage;
 import net.minecraft.server.dialog.input.SingleOptionInput;
 import net.minecraft.world.item.ItemStackTemplate;
 
-import java.util.Collections;
-import java.util.List;
-import java.util.Optional;
+import com.mojang.serialization.JavaOps;
 
 public final class DialogUtil {
     public static ItemBody itemBody(ItemStackTemplate icon, Component description) {

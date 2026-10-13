@@ -1,13 +1,19 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.fabric;
 
 import net.fabricmc.loader.api.FabricLoader;
-import org.jspecify.annotations.NullMarked;
+
 import xland.mcmod.neospeedzero.fabric.event.PlatformEventsFabric;
 import xland.mcmod.neospeedzero.fabric.network.PlatformNetworkFabric;
 import xland.mcmod.neospeedzero.util.PlatformAPI;
-
 import xland.mcmod.neospeedzero.util.event.PlatformEvents;
 import xland.mcmod.neospeedzero.util.network.PlatformNetwork;
+
+import org.jspecify.annotations.NullMarked;
 
 @PlatformAPI.Implementation(PlatformAPI.Platform.FABRIC)
 @NullMarked

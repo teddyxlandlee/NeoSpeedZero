@@ -1,8 +1,13 @@
+/*
+ * NeoSpeedZero: load customizable datapack-driven speedrun goals.
+ * Copyright (C) 2025-2026 teddyxlandlee
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
 package xland.mcmod.neospeedzero.resource;
 
-import com.mojang.datafixers.util.Either;
-import com.mojang.serialization.Codec;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
+import java.util.Optional;
+import java.util.stream.Stream;
+
 import net.minecraft.advancements.predicates.DataComponentMatchers;
 import net.minecraft.advancements.predicates.ItemPredicate;
 import net.minecraft.advancements.predicates.MinMaxBounds;
@@ -13,10 +18,12 @@ import net.minecraft.core.registries.codec.RegistryCodecs;
 import net.minecraft.util.StringRepresentable;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStackTemplate;
+
 import xland.mcmod.neospeedzero.record.SpeedrunChallenge;
 
-import java.util.Optional;
-import java.util.stream.Stream;
+import com.mojang.datafixers.util.Either;
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 @org.jspecify.annotations.NullMarked
 final class ItemGoalPredicate extends GoalPredicate.OfItemPredicate {
