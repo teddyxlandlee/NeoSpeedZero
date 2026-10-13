@@ -3,9 +3,10 @@ import java.util.*
 
 plugins {
     `java-library`
-    id("net.fabricmc.fabric-loom") version "1.17-SNAPSHOT" apply false
+    id("net.fabricmc.fabric-loom") version "1.18-SNAPSHOT" apply false
     id("com.gradleup.shadow") version "9.6.1" apply false
     id("com.modrinth.minotaur") version "2.+"
+    id("com.diffplug.spotless") version "8.10.4"
 }
 
 allprojects {
@@ -22,7 +23,8 @@ allprojects {
 }
 
 subprojects {
-    apply(plugin = "java-library")
+    project.plugins.apply("java-library")
+    project.plugins.apply("com.diffplug.spotless")
 
     java {
         withSourcesJar()
@@ -31,6 +33,22 @@ subprojects {
 
     tasks.withType<JavaCompile>().configureEach {
         options.release.set(25)
+    }
+
+    spotless {
+        java {
+            importOrder(
+                "java|javax",
+                "net.minecraft", "net.fabricmc|net.neoforged|net.minecraftforge", "io.papermc|org.bukkit",
+                "xland.mcmod.neospeedzero", "xland.mcmod",
+                "org.jetbrains.annotations|org.intellij.lang.annotations|org.jspecify",
+                ""
+            )
+            expandWildcardImports()
+            removeUnusedImports()
+
+            licenseHeaderFile(rootProject.file("HEADER.txt"))
+        }
     }
 }
 

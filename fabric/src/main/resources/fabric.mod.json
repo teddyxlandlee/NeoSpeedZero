@@ -10,7 +10,7 @@
   "contact": {
     "homepage": "https://modrinth.com/mod/neospeedzero"
   },
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0-only",
   "icon": "assets/neospeedzero/icon.png",
   "environment": "*",
   "entrypoints": {
@@ -29,8 +29,8 @@
     "neospeedzero-fabric.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.19",
-    "minecraft": ">=26",
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3-",
     "java": ">=25",
     "fabric-api": "*"
   },
