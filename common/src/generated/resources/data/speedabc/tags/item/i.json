@@ -2,6 +2,9 @@
   "replace": false,
   "values": [
     "minecraft:ice",
+    "minecraft:ice_ball",
+    "minecraft:ice_crystal",
+    "minecraft:icicle",
     "minecraft:ink_sac",
     "minecraft:iron_axe",
     "minecraft:iron_bars",
