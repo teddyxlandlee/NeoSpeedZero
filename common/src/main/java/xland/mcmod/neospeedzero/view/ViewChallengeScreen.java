@@ -11,7 +11,6 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.PageButton;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.resources.Identifier;
-import net.minecraft.util.Mth;
 import net.minecraft.util.TriState;
 import net.minecraft.world.item.ItemStack;
 
@@ -98,8 +97,8 @@ public class ViewChallengeScreen extends AbstractSlottedScreen {
 
     protected void updateThisPage() {
         // [indexFrom, indexTo)
-        final int indexFrom = Mth.clamp(snapshot.challenges().size() - 1, 0, page * 63);
-        final int indexTo = Mth.clamp(snapshot.challenges().size(), 0, (page + 1) * 63);
+        final int indexFrom = Math.clamp(snapshot.challenges().size() - 1, 0, page * 63);
+        final int indexTo = Math.clamp(snapshot.challenges().size(), 0, (page + 1) * 63);
 
         // Clear existing ones
         slots.forEach(slot -> slot.setItemStack(ItemStack.EMPTY));

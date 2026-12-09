@@ -85,10 +85,12 @@ public abstract sealed class TranslatableComponentFactory implements java.io.Ser
     }
 
     @java.io.Serial
-    private static final long serialVersionUID = 1L;
-
-    @java.io.Serial
     private Object writeReplace() {
         return new SerProxy(key, fallback, this instanceof WithArgs);
+    }
+
+    @java.io.Serial
+    private void readObject(java.io.ObjectInputStream stream) throws java.io.InvalidObjectException {
+        throw new java.io.InvalidObjectException("Proxy required");
     }
 }

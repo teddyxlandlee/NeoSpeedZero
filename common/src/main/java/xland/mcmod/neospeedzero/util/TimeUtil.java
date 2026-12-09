@@ -6,6 +6,8 @@
 package xland.mcmod.neospeedzero.util;
 
 import java.time.Duration;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
 
 import net.minecraft.network.chat.Component;
 
@@ -34,4 +36,6 @@ public final class TimeUtil {
     }
 
     private TimeUtil() {}
+
+    public static final DateTimeFormatter SLASHED_DATE = DateTimeFormatter.ofPattern("uuuu/MM/dd", Locale.ROOT);
 }

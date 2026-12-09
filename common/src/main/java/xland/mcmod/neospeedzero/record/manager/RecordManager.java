@@ -5,10 +5,13 @@
  */
 package xland.mcmod.neospeedzero.record.manager;
 
-import java.io.BufferedInputStream;
-import java.io.BufferedOutputStream;
+import java.io.*;
+import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.time.Instant;
+import java.time.ZoneOffset;
 import java.util.*;
 import java.util.stream.Collectors;
 import java.util.zip.GZIPInputStream;
@@ -37,6 +40,7 @@ import org.jspecify.annotations.Nullable;
 import com.mojang.logging.LogUtils;
 import io.netty.buffer.ByteBufUtil;
 import org.slf4j.Logger;
+import xland.mcmod.neospeedzero.util.TimeUtil;
 
 public class RecordManager {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -179,6 +183,12 @@ public class RecordManager {
             @Unmodifiable Map<UUID, UUID> playerToRecordIdMap,
             @Unmodifiable Set<SpeedrunRecord> records
     ) {
+        public Snapshot {
+            infos = Map.copyOf(infos);
+            playerToRecordIdMap = Map.copyOf(playerToRecordIdMap);
+            records = Set.copyOf(records);
+        }
+
         private void loadTo(RecordManager manager) {
             Map<UUID, SpeedrunRecordHolder> recordMap = new LinkedHashMap<>();
             for (SpeedrunRecord record : records()) {
@@ -204,11 +214,11 @@ public class RecordManager {
         );
     }
 
-//    private final ExecutorService historyExecutor = Executors.newVirtualThreadPerTaskExecutor();
     private static final Thread.Builder THREAD_BUILDER = Thread.ofVirtual().name("History-Record-Saver-", 1);
 
     private void saveHistoricalRecordAsync(SpeedrunRecordHolder holder) {
         THREAD_BUILDER.start(() -> {
+            var instant = Instant.now();
             try {
                 var ops = RegistryOps.create(NbtOps.INSTANCE, server.registryAccess());
                 CompoundTag compound = SpeedrunRecordHolder.CODEC.encodeStart(ops, holder)
@@ -218,18 +228,32 @@ public class RecordManager {
 
                 String recordIdString = holder.record().recordId().toString();
                 Path path = this.serverDir()
-                        .resolve("historical_records")
-                        .resolve(recordIdString.substring(0, 2))
-                        .resolve(recordIdString + ".dat");
+                        .resolve("historical_records_v4")
+                        .resolve(formatUtcDate(instant))
+                        .resolve(recordIdString + ".nbt.gz");
                 Files.createDirectories(path.getParent());
 
-                NbtIo.writeCompressed(compound, path);
+                Path tmpPath = path.resolveSibling(recordIdString + ".tmp");
+                NbtIo.writeCompressed(compound, tmpPath);
+                safeAtomicMove(tmpPath, path);
             } catch (Exception e) {
                 LOGGER.error("Failed to save historical record {}", holder.record().recordId(), e);
             }
         });
     }
 
+    private static void safeAtomicMove(Path source, Path target) throws IOException {
+        try {
+            Files.move(source, target, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
+        } catch (AtomicMoveNotSupportedException e) {
+            LOGGER.warn("Atomic move unsupported, fallback to non-atomic path", e);
+            Files.move(source, target, StandardCopyOption.REPLACE_EXISTING);
+        }
+    }
+
+    private static String formatUtcDate(Instant instant) {
+        return TimeUtil.SLASHED_DATE.format(instant.atOffset(ZoneOffset.UTC));
+    }
 
     @ApiStatus.Internal
     public void registerLegacyRecord(ServerPlayer player, SpeedrunRecord record) {
@@ -256,6 +280,36 @@ public class RecordManager {
             return;
         }
         snapshot.loadTo(this);
+
+        Path historicalRecordsV3 = path.resolveSibling("historical_records");
+        if (Files.isDirectory(historicalRecordsV3)) {
+            try {
+                dumpHistoryMigrationScript(historicalRecordsV3.getParent());
+            } catch (IOException e) {
+                LOGGER.warn("Failed to dump {} to {}", MIGRATION_SCRIPT_NAME, historicalRecordsV3.getParent(), e);
+            }
+        }
+    }
+
+    private static final String MIGRATION_SCRIPT_RESOURCE = "/xland/mcmod/neospeedzero/record/manager/migrate_ns0_history.py";
+    private static final String MIGRATION_SCRIPT_NAME = "migrate_ns0_history.py";
+
+    private static void dumpHistoryMigrationScript(Path modRoot) throws IOException {
+        final Path target = modRoot.resolve(MIGRATION_SCRIPT_NAME);
+        if (Files.exists(target)) {
+            LOGGER.info("Pre-v4 history archives found. Migration tool already exists in {}", target.toAbsolutePath());
+        } else {
+            InputStream source = RecordManager.class.getResourceAsStream(MIGRATION_SCRIPT_RESOURCE);
+            if (source == null) throw new FileNotFoundException(MIGRATION_SCRIPT_RESOURCE + " not found in mod JAR");
+            try (source) {
+                Files.copy(source, target);
+            }
+
+            LOGGER.info("Pre-v4 history archives found. Migration tool: {}", target.toAbsolutePath());
+        }
+        LOGGER.info("  inspect : python3 {} --root \"{}\"", MIGRATION_SCRIPT_NAME, modRoot);
+        LOGGER.info("  migrate : python3 {} --root \"{}\" --apply", MIGRATION_SCRIPT_NAME, modRoot);
+        LOGGER.info("  (dry-run is the default; an existing target is never overwritten)");
     }
 
     public void saveToServer() {

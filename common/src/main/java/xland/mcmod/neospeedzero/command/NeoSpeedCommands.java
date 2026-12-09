@@ -130,7 +130,7 @@ public final class NeoSpeedCommands {
                                     )
                             )
                             .then(literal("record")
-                                    .then(argument("reference", StringArgumentType.word())
+                                    .then(argument("reference", StringArgumentType.string())
                                             .suggests((context, builder) -> {
                                                 NeoSpeedServer.getRecordManager(context.getSource().getServer()).getAllRecordIds().forEach(uuid -> {
                                                     // Due to performance concerns, detailed tooltips won't be suggested so far

@@ -9,7 +9,6 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
-import java.util.Objects;
 import java.util.jar.Attributes;
 import java.util.jar.JarInputStream;
 
@@ -20,12 +19,13 @@ import io.papermc.paper.plugin.bootstrap.PluginProviderContext;
 import io.papermc.paper.plugin.lifecycle.event.registrar.RegistrarEvent;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import org.bukkit.plugin.java.JavaPlugin;
-
-import com.google.common.base.Preconditions;
 import net.kyori.adventure.text.Component;
+import org.slf4j.Logger;
 
 @SuppressWarnings({"UnstableApiUsage", "unused"})
 public class NeoSpeedZeroPaperBootstrap implements PluginBootstrap {
+    private static final Logger LOGGER = org.slf4j.LoggerFactory.getLogger(NeoSpeedZeroPaperBootstrap.class);
+
     @Override
     public void bootstrap(BootstrapContext context) {
         context.getLifecycleManager().registerEventHandler(LifecycleEvents.DATAPACK_DISCOVERY, (RegistrarEvent<DatapackRegistrar> event) -> {
@@ -43,9 +43,13 @@ public class NeoSpeedZeroPaperBootstrap implements PluginBootstrap {
                     packCopy = pluginSource;
                 } else {
                     // 1. Check version. Identical implementation version is accepted.
-                    final var myVersion = NeoSpeedZeroPaperBootstrap.class.getPackage().getImplementationVersion();
-                    Preconditions.checkState(myVersion != null, "Running a corrupted NeoSpeedZero" +
-                            " plugin without Implementation-Version attribute or valid manifest");
+                    Object myVersion = NeoSpeedZeroPaperBootstrap.class.getPackage().getImplementationVersion();
+                    if (myVersion == null) {
+                        LOGGER.warn("Running a corrupted NeoSpeedZero plugin without Implementation-Version attribute or valid manifest. Builtin datapack cache force disabled.");
+                        myVersion = new Object();   // will never equal to packCopyVersion
+                    } else {
+                        LOGGER.info("Plugin version: {}", myVersion);
+                    }
 
                     packCopy = Files.createDirectories(context.getDataDirectory()).resolve(".ns0-builtin-pack_copy.zip");
                     String packCopyVersion = null;
@@ -53,10 +57,11 @@ public class NeoSpeedZeroPaperBootstrap implements PluginBootstrap {
                     if (Files.isRegularFile(packCopy)) {
                         try (var jis = new JarInputStream(Files.newInputStream(packCopy))) {
                             packCopyVersion = jis.getManifest().getMainAttributes().getValue(Attributes.Name.IMPLEMENTATION_VERSION);
+                        } catch (Exception _) {
                         }
                     }
-                    org.slf4j.LoggerFactory.getLogger(NeoSpeedZeroPaperBootstrap.class).info("packCopyVersion = {}", myVersion);
-                    if (!Objects.equals(myVersion, packCopyVersion)) {
+                    LOGGER.info("Cache version: {}", packCopyVersion);
+                    if (!myVersion.equals(packCopyVersion)) {
                         // 2. If version unmatch (or file does not exist), copy it
                         Files.copy(context.getPluginSource(), packCopy, StandardCopyOption.REPLACE_EXISTING);
                     }

@@ -24,7 +24,7 @@ public final class SpeedrunDifficulties {
     private static final ConcurrentMap<Identifier, SpeedrunDifficulty> REGISTRY_MAP = Maps.newConcurrentMap();
 
     public static void register(SpeedrunDifficulty difficulty) {
-        if (REGISTRY_MAP.put(difficulty.id(), difficulty) != null) {
+        if (REGISTRY_MAP.putIfAbsent(difficulty.id(), difficulty) != null) {
             throw new IllegalStateException("Duplicate registry of " + difficulty.id());
         }
     }
