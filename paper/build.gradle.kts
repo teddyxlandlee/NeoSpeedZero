@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    paperweight.paperDevBundle("26.3.build.+")
+    paperweight.paperDevBundle("26.4.build.+")
     implementation(project(":common")) {
         isTransitive = false    // we don't want those client-only code on classpath
     }

@@ -6,6 +6,7 @@
 package xland.mcmod.neospeedzero;
 
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.ComponentUtils;
@@ -100,13 +101,15 @@ public final class NeoSpeedMessages {
     }
 
     private static void playSound(ServerPlayer serverPlayer, boolean myWin) {
-        final SoundEvent soundEvent = myWin ? SoundEvents.UI_TOAST_CHALLENGE_COMPLETE : SoundEvents.EXPERIENCE_ORB_PICKUP;
+        final Holder<SoundEvent> soundEvent = myWin ?
+                SoundEvents.UI_TOAST_CHALLENGE_COMPLETE :
+                BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EXPERIENCE_ORB_PICKUP);
         playNotifySound(serverPlayer, soundEvent);
     }
 
-    private static void playNotifySound(ServerPlayer player, SoundEvent soundEvent) {
+    private static void playNotifySound(ServerPlayer player, Holder<SoundEvent> soundEvent) {
         player.connection.send(new ClientboundSoundPacket(
-                BuiltInRegistries.SOUND_EVENT.wrapAsHolder(soundEvent),
+                soundEvent,
                 SoundSource.MASTER,
                 player.getX(), player.getY(), player.getZ(),
                 /*volume=*/.8F, /*pitch=*/1.0F,

@@ -11,12 +11,9 @@ import java.util.HashMap;
 import java.util.Map;
 
 import net.minecraft.core.HolderLookup;
-import net.minecraft.core.Registry;
 import net.minecraft.resources.FileToIdConverter;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.RegistryOps;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.StrictJsonParser;
@@ -42,7 +39,6 @@ import org.slf4j.Logger;
 public class SpeedrunGoalManager extends SimplePreparableReloadListener<Map<Identifier, SpeedrunGoal>> {
     private static final Logger LOGGER = LogUtils.getLogger();
     public static final Identifier GOAL_KEY_ID = Identifier.fromNamespaceAndPath(NeoSpeedZero.MOD_ID, "goals");
-    public static final ResourceKey<Registry<SpeedrunGoal>> GOAL_KEY = ResourceKey.createRegistryKey(GOAL_KEY_ID);
     /**
      * NeoSpeedZero's datapack layout: {@code data/<namespace>/neospeedzero/goals/<id>.json}.
      * Do not rely on the registry directory layout here: Fabric/NeoForge prepend the registry
@@ -69,11 +65,10 @@ public class SpeedrunGoalManager extends SimplePreparableReloadListener<Map<Iden
         final DynamicOps<JsonElement> ops = RegistryOps.create(JsonOps.INSTANCE, this.registries);
         final Map<Identifier, SpeedrunGoal> result = new HashMap<>();
 
-        for (Map.Entry<Identifier, Resource> entry : LISTER.listMatchingResources(resourceManager).entrySet()) {
-            final Identifier location = entry.getKey();
+        LISTER.listMatchingResources(resourceManager).forEach((location, resource) -> {
             final Identifier id = LISTER.fileToId(location);
 
-            try (Reader reader = entry.getValue().openAsReader()) {
+            try (Reader reader = resource.openAsReader()) {
                 SpeedrunGoal.CODEC.parse(ops, StrictJsonParser.parse(reader))
                         .ifSuccess(parsed -> {
                             if (result.putIfAbsent(id, parsed) != null) {
@@ -84,7 +79,7 @@ public class SpeedrunGoalManager extends SimplePreparableReloadListener<Map<Iden
             } catch (JsonParseException | IllegalArgumentException | IOException e) {
                 LOGGER.error("Couldn't parse data file '{}' from '{}'", id, location, e);
             }
-        }
+        });
 
         return result;
     }

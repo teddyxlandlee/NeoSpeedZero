@@ -3,7 +3,7 @@ import java.util.*
 
 plugins {
     `java-library`
-    id("net.fabricmc.fabric-loom") version "1.18-SNAPSHOT" apply false
+    id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT" apply false
     id("com.gradleup.shadow") version "9.6.1" apply false
     id("com.modrinth.minotaur") version "2.+"
     id("com.diffplug.spotless") version "8.10.4"

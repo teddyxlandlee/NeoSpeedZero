@@ -10,9 +10,11 @@ import static net.minecraft.commands.Commands.*;
 import java.util.function.Consumer;
 
 import net.minecraft.commands.CommandSourceStack;
-import net.minecraft.commands.SharedSuggestionProvider;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.commands.arguments.IdentifierArgument;
+import net.minecraft.commands.arguments.StringArgument;
+import net.minecraft.commands.suggestions.SuggestionContext;
+import net.minecraft.commands.suggestions.SuggestionProviders;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
@@ -38,8 +40,10 @@ public final class NeoSpeedCommands {
             return literal("neospeed")
                     .then(literal("start")
                             .then(argument("goal", IdentifierArgument.id())
-                                    .suggests((_, builder) ->
-                                            SharedSuggestionProvider.suggestResource(SpeedrunGoal.Holder.holders().keySet(), builder))
+                                    .suggests(SuggestionProviders.serverOnly((_, _, builder) -> {
+                                        final var keys = SpeedrunGoal.Holder.holders().keySet();
+                                        return SuggestionContext.suggestResource(keys, builder);
+                                    }))
                                     .executes(context -> {
                                         Identifier goalId = IdentifierArgument.getId(context, "goal");
                                         ServerPlayer player = context.getSource().getPlayerOrException();
@@ -51,8 +55,10 @@ public final class NeoSpeedCommands {
                                         return Command.SINGLE_SUCCESS;
                                     })
                                     .then(argument("difficulty", IdentifierArgument.id())
-                                            .suggests((_, builder) ->
-                                                    SharedSuggestionProvider.suggestResource(SpeedrunDifficulties.keys(), builder))
+                                            .suggests(SuggestionProviders.serverOnly((_, _, builder) -> {
+                                                final var keys = SpeedrunDifficulties.keys();
+                                                return SuggestionContext.suggestResource(keys, builder);
+                                            }))
                                             .executes(context -> {
                                                 Identifier goalId = IdentifierArgument.getId(context, "goal");
                                                 Identifier difficultyId = IdentifierArgument.getId(context, "difficulty");
@@ -130,14 +136,20 @@ public final class NeoSpeedCommands {
                                     )
                             )
                             .then(literal("record")
-                                    .then(argument("reference", StringArgumentType.string())
-                                            .suggests((context, builder) -> {
-                                                NeoSpeedServer.getRecordManager(context.getSource().getServer()).getAllRecordIds().forEach(uuid -> {
-                                                    // Due to performance concerns, detailed tooltips won't be suggested so far
-                                                    builder.suggest(uuid.toString());
-                                                });
+                                    .then(argument("reference", StringArgument.string())
+//                                            .suggests((context, builder) -> {
+//                                                NeoSpeedServer.getRecordManager(context.getSource().getServer()).getAllRecordIds().forEach(uuid -> {
+//                                                    // Due to performance concerns, detailed tooltips won't be suggested so far
+//                                                    builder.suggest(uuid.toString());
+//                                                });
+//                                                return builder.buildFuture();
+//                                            })
+                                            .suggests(SuggestionProviders.serverOnly((server, _, builder) -> {
+                                                final var recordManager = NeoSpeedServer.getRecordManager(server);
+                                                final String remaining = builder.getRemainingLowerCase();
+                                                RecordReference.suggest(recordManager, remaining, builder::suggest);
                                                 return builder.buildFuture();
-                                            })
+                                            }))
                                             .executes(context -> {
                                                 final ServerPlayer me = context.getSource().getPlayerOrException();
                                                 var ref = RecordReference.of(StringArgumentType.getString(context, "reference"));

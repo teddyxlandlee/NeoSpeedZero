@@ -44,7 +44,7 @@ final class PaperNetwork extends PlatformNetwork {
         C2S.put(key, p -> callback.accept(CraftBukkitConversions.asVanillaServerPlayer(p)));
     }
 
-    private static final ConcurrentMap<Identifier, StreamCodec<RegistryFriendlyByteBuf, ?>> S2C = new ConcurrentHashMap<>();
+    private static final ConcurrentMap<Identifier, StreamCodec<? super RegistryFriendlyByteBuf, ?>> S2C = new ConcurrentHashMap<>();
 
     static Collection<?> getS2CKeys() {
         return S2C.keySet();

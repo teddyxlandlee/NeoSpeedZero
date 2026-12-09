@@ -10,8 +10,8 @@ import java.util.Objects;
 
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -47,30 +47,30 @@ abstract class AbstractSlottedScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(guiGraphics, mouseX, mouseY, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
+        super.extractRenderState(guiGraphics);
         final int leftPos = this.leftPos;
         final int topPos = this.topPos;
 
         guiGraphics.pose().pushMatrix();
         guiGraphics.pose().translate(leftPos, topPos);
         guiGraphics.text(this.font, this.title, 8, 6, 0xff404040, false);
-        this.findHoveredSlot(mouseX, mouseY);
+        this.findHoveredSlot(guiGraphics.mouseX(), guiGraphics.mouseY());
         renderSlotHighlightBack(guiGraphics);
         this.renderSlots(guiGraphics);
         renderSlotHighlightFront(guiGraphics);
         guiGraphics.pose().popMatrix();
 
-        this.renderTooltip(guiGraphics, mouseX, mouseY);
+        this.renderTooltip(guiGraphics, guiGraphics.mouseX(), guiGraphics.mouseY());
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
-        super.extractBackground(guiGraphics, mouseX, mouseY, partialTick);
-        this.renderExtraBackground(guiGraphics, mouseX, mouseY, partialTick);
+    public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+        super.extractBackground(guiGraphics);
+        this.renderExtraBackground(guiGraphics);
     }
 
-    protected abstract void renderExtraBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick);
+    protected abstract void renderExtraBackground(GuiGraphicsExtractor guiGraphics);
 
     protected void renderSlots(GuiGraphicsExtractor guiGraphics) {
         for (FakeSlot slot : this.slots) {
@@ -110,14 +110,14 @@ abstract class AbstractSlottedScreen extends Screen {
     private void renderSlotHighlightBack(GuiGraphicsExtractor guiGraphics) {
         FakeSlot cachedHoveredSlot = this.getCachedHoveredSlot();
         if (cachedHoveredSlot != null) {
-            guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, SLOT_HIGHLIGHT_BACK_SPRITE, cachedHoveredSlot.x() - 4, cachedHoveredSlot.y() - 4, 24, 24);
+            guiGraphics.blitSprite(GuiPipeline.TEXTURED, SLOT_HIGHLIGHT_BACK_SPRITE, cachedHoveredSlot.x() - 4, cachedHoveredSlot.y() - 4, 24, 24);
         }
     }
 
     private void renderSlotHighlightFront(GuiGraphicsExtractor guiGraphics) {
         FakeSlot cachedHoveredSlot = this.getCachedHoveredSlot();
         if (cachedHoveredSlot != null) {
-            guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, SLOT_HIGHLIGHT_FRONT_SPRITE, cachedHoveredSlot.x() - 4, cachedHoveredSlot.y() - 4, 24, 24);
+            guiGraphics.blitSprite(GuiPipeline.TEXTURED, SLOT_HIGHLIGHT_FRONT_SPRITE, cachedHoveredSlot.x() - 4, cachedHoveredSlot.y() - 4, 24, 24);
         }
     }
 

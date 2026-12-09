@@ -8,8 +8,8 @@ package xland.mcmod.neospeedzero.view;
 import java.util.Arrays;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.screens.inventory.PageButton;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.TriState;
 import net.minecraft.world.item.ItemStack;
@@ -114,18 +114,13 @@ public class ViewChallengeScreen extends AbstractSlottedScreen {
     }
 
     private void updateButtonVisibility() {
-        this.prevButton.visible = hasPreviousPage();
-        this.nextButton.visible = hasNextPage();
+        this.prevButton.setVisible(hasPreviousPage());
+        this.nextButton.setVisible(hasNextPage());
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(guiGraphics, mouseX, mouseY, partialTick);
-    }
-
-    @Override
-    protected void renderExtraBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
-        guiGraphics.blit(RenderPipelines.GUI_TEXTURED, BACKGROUND, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 176, 166);
+    protected void renderExtraBackground(GuiGraphicsExtractor guiGraphics) {
+        guiGraphics.blit(GuiPipeline.TEXTURED, BACKGROUND, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 176, 166);
         // Coloring
         for (int i = 0; i < 63; i++) {
             FakeSlot fakeSlot = slots.get(i);
@@ -137,6 +132,6 @@ public class ViewChallengeScreen extends AbstractSlottedScreen {
     }
 
     private void blitSprite(GuiGraphicsExtractor guiGraphics, Identifier sprite, int x, int y) {
-        guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprite, 16, 16, 0, 0, leftPos + x, topPos + y, 16, 16);
+        guiGraphics.blitSprite(GuiPipeline.TEXTURED, sprite, 16, 16, 0, 0, leftPos + x, topPos + y, 16, 16);
     }
 }

@@ -13,6 +13,7 @@ import java.util.function.Supplier;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.arguments.BooleanArgument;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -41,7 +42,6 @@ import xland.mcmod.neospeedzero.util.event.PlatformEvents;
 import org.jetbrains.annotations.ApiStatus;
 import org.jspecify.annotations.NullMarked;
 
-import com.mojang.brigadier.arguments.BoolArgumentType;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.serialization.Codec;
 import org.apache.commons.lang3.BooleanUtils;
@@ -88,7 +88,7 @@ public final class PlatformEventsNeoForge extends PlatformEvents {
     @Override
     public Predicate<? super MinecraftServer> registerBooleanGameRule(String id, GameRuleCategory category, boolean defaultValue) {
         var gameRuleProvider = GAME_RULE_REG.register(id, () -> new GameRule<>(
-                category, GameRuleType.BOOL, BoolArgumentType.bool(), GameRuleTypeVisitor::visitBoolean, Codec.BOOL, BooleanUtils::toInteger, defaultValue, FeatureFlagSet.of()
+                category, GameRuleType.BOOL, BooleanArgument.INSTANCE, GameRuleTypeVisitor::visitBoolean, Codec.BOOL, BooleanUtils::toInteger, defaultValue, FeatureFlagSet.of()
         ));
         return server -> server.getGameRules().get(gameRuleProvider.value());
     }

@@ -66,7 +66,7 @@ public final class StreamIoUtil {
     public static <O, C extends Collection<O>> StreamCodec<RegistryFriendlyByteBuf, C> ofJsonArrayString(Codec<O> codec, IntFunction<C> collectionFactory) {
         return StreamCodec.of(
                 /*encode=*/(buf, objs) -> {
-                    RegistryOps<JsonElement> ops = RegistryOps.create(JsonOps.INSTANCE, buf.registryAccess());
+                    RegistryOps<JsonElement> ops = RegistryOps.create(JsonOps.INSTANCE, buf.registries());
                     var arr = new JsonArray();
                     for (O obj : objs) {
                         JsonElement json = codec.encodeStart(ops, obj).getOrThrow();
@@ -77,7 +77,7 @@ public final class StreamIoUtil {
                 /*decode=*/buf -> {
                     JsonArray json = GSON.fromJson(INF_UTF8.decode(buf), JsonArray.class);
                     C c = collectionFactory.apply(json.size());
-                    RegistryOps<JsonElement> ops = RegistryOps.create(JsonOps.INSTANCE, buf.registryAccess());
+                    RegistryOps<JsonElement> ops = RegistryOps.create(JsonOps.INSTANCE, buf.registries());
                     for (JsonElement e : json) {
                         c.add(codec.parse(ops, e).getOrThrow());
                     }

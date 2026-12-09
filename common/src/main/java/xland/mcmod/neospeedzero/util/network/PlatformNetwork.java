@@ -62,7 +62,7 @@ public abstract class PlatformNetwork {
         return new CustomPacketPayload.TypeAndCodec<>(original.type(), new TransformedStreamCodec<>(original.codec()));
     }
 
-    private record TransformedStreamCodec<T extends CustomPacketPayload>(StreamCodec<RegistryFriendlyByteBuf, T> original) implements StreamCodec<RegistryFriendlyByteBuf, T> {
+    private record TransformedStreamCodec<T extends CustomPacketPayload>(StreamCodec<? super RegistryFriendlyByteBuf, T> original) implements StreamCodec<RegistryFriendlyByteBuf, T> {
         private static void packByteArray(ByteBuf dest, ByteBuf src) {
             VarInt.write(dest, src.readableBytes());  // length
             dest.writeBytes(src);
@@ -77,7 +77,7 @@ public abstract class PlatformNetwork {
         public void encode(RegistryFriendlyByteBuf buf, T payload) {
             ByteBuf localBufCache = BUF_CACHE.get();
             try {
-                original.encode(new RegistryFriendlyByteBuf(localBufCache, buf.registryAccess()), payload);
+                original.encode(new RegistryFriendlyByteBuf(localBufCache, buf.registries(), buf.ids()), payload);
                 packByteArray(buf, localBufCache);
             } finally {
                 localBufCache.clear();
@@ -89,7 +89,7 @@ public abstract class PlatformNetwork {
             ByteBuf localBufCache = BUF_CACHE.get();
             try {
                 unpackByteArray(localBufCache, buf);
-                return original.decode(new RegistryFriendlyByteBuf(localBufCache, buf.registryAccess()));
+                return original.decode(new RegistryFriendlyByteBuf(localBufCache, buf.registries(), buf.ids()));
             } finally {
                 localBufCache.clear();
             }
