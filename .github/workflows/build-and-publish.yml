@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - master
+      - '26.2'
+      - '26.3'
   workflow_dispatch:
 
 jobs:
