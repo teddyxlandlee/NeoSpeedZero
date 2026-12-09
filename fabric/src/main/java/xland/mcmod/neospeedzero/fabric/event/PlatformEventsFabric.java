@@ -7,11 +7,13 @@ package xland.mcmod.neospeedzero.fabric.event;
 
 import java.util.Objects;
 import java.util.function.Consumer;
+import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.packs.PackType;
@@ -70,10 +72,10 @@ public final class PlatformEventsFabric extends PlatformEvents {
         });
     }
 
-    public void registerResourceReloadListener(Identifier id, Supplier<? extends PreparableReloadListener> factory) {
+    public void registerResourceReloadListener(Identifier id, Function<HolderLookup.Provider, PreparableReloadListener> factory) {
         ResourceLoader.get(PackType.SERVER_DATA).registerReloadListener(
                 Objects.requireNonNull(id, "id cannot be null."),
-                factory.get()
+                new RegistryResourceReloadListener(factory)
         );
     }
 

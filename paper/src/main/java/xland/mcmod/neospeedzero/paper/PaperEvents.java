@@ -14,6 +14,7 @@ import java.util.function.Predicate;
 import java.util.function.Supplier;
 
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.packs.resources.PreparableReloadListener;
@@ -94,8 +95,9 @@ final class PaperEvents extends PlatformEvents {
     }
 
     @Override
-    public void registerResourceReloadListener(Identifier id, Supplier<? extends PreparableReloadListener> factory) {
-        PreparableReloadListener listener = factory.get();
+    public void registerResourceReloadListener(Identifier id, Function<HolderLookup.Provider, PreparableReloadListener> factory) {
+        final var registryAccess = CraftBukkitConversions.getRegistryAccess();
+        PreparableReloadListener listener = factory.apply(registryAccess);
         if (listener instanceof SpeedrunGoalManager goalManager) {
             Object prev;
             // Compared to compareAndSet(), getAndSet() rewrites the field when the check fails,
