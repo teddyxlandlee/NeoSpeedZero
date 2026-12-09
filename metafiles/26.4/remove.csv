@@ -99,6 +99,7 @@ S,strider_spawn_egg,6,炽足兽刷怪蛋
 S,structure_block,4,结构方块
 S,structure_void,4,结构空位
 S,sulfur_cube_bucket,4,硫方怪桶
+S,sulfur_cube_spawn_egg,6,硫方怪刷怪蛋
 T,tadpole_spawn_egg,5,蝌蚪刷怪蛋
 T,test_block,4,测试方块
 T,test_instance_block,6,测试实例方块

@@ -33,6 +33,7 @@ import xland.mcmod.neospeedzero.NeoSpeedTranslations;
 import xland.mcmod.neospeedzero.NeoSpeedZero;
 import xland.mcmod.neospeedzero.record.SpeedrunRecord;
 import xland.mcmod.neospeedzero.util.StreamIoUtil;
+import xland.mcmod.neospeedzero.util.TimeUtil;
 
 import org.jetbrains.annotations.*;
 import org.jspecify.annotations.Nullable;
@@ -40,7 +41,6 @@ import org.jspecify.annotations.Nullable;
 import com.mojang.logging.LogUtils;
 import io.netty.buffer.ByteBufUtil;
 import org.slf4j.Logger;
-import xland.mcmod.neospeedzero.util.TimeUtil;
 
 public class RecordManager {
     private static final Logger LOGGER = LogUtils.getLogger();

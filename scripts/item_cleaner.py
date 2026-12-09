@@ -91,6 +91,8 @@ def auto_remove_pitfalls(original_csv, avoid_csv, output_csv):
             print(f"   - {item['id']} ({item['name']}) 风险类型: {item['risk_type']}")
     else:
         print("ℹ️ 未找到需清理的匹配项")
+        print("⚠ 警告：避坑列表中的 ID 一个都没有匹配到，滤镜可能没有生效！")
+        print("   请检查：输入 CSV 是否已经过滤过，或 remove.csv 是否属于对应版本。")
     
     if unmatched:
         print(f"❌ 未匹配项 ({len(unmatched)}个):")
