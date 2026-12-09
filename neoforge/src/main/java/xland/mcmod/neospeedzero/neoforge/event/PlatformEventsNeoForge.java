@@ -7,11 +7,13 @@ package xland.mcmod.neospeedzero.neoforge.event;
 
 import java.util.Objects;
 import java.util.function.Consumer;
+import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
@@ -73,10 +75,10 @@ public final class PlatformEventsNeoForge extends PlatformEvents {
         });
     }
 
-    public void registerResourceReloadListener(Identifier id, Supplier<? extends PreparableReloadListener> factory) {
+    public void registerResourceReloadListener(Identifier id, Function<HolderLookup.Provider, PreparableReloadListener> factory) {
         NeoForge.EVENT_BUS.addListener(
                 AddServerReloadListenersEvent.class,
-                event -> event.addListener(id, factory.get())
+                event -> event.addListener(id, factory.apply(event.getServerResources().getRegistryLookup()))
         );
     }
 
