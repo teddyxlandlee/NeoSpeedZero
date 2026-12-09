@@ -220,21 +220,60 @@ def generate_csv(version: str, output_csv: str | Path, base_dir: str):
 # ========================
 # 数据包生成模块
 # ========================
-def generate_datapack(input_csv, output_dir):
-    """从CSV文件生成数据包"""
+def load_remove_ids(remove_csv: str | Path) -> set[str]:
+    """读取避坑列表（remove.csv）中的物品 ID。"""
+    with open(remove_csv, 'r', encoding='utf-8-sig', newline='') as f:
+        reader = csv.DictReader(f)
+        if 'id' not in (reader.fieldnames or []):
+            raise ValueError(f"避坑列表 {remove_csv} 缺少 'id' 列")
+        return {row['id'].strip() for row in reader if row.get('id', '').strip()}
+
+
+def generate_datapack(input_csv, output_dir, remove_csv=None, *, auto_remove=True, allow_spawn_eggs=False):
+    """从CSV文件生成数据包
+
+    remove_csv 为 None 且 auto_remove 为真时，会自动使用输入 CSV 同目录下的
+    remove.csv；生成前会强制剔除避坑列表中的物品，避免未过滤的 CSV 混入数据包。
+    """
     # 1. 读取CSV数据
     try:
         print(f"⏳ 正在读取CSV文件: {input_csv}")
         items = []
-        with open(input_csv, 'r', encoding='utf-8') as f:
+        with open(input_csv, 'r', encoding='utf-8-sig', newline='') as f:
             reader = csv.DictReader(f)
-            has_pinyin = 'pinyin_initial' in reader.fieldnames
+            fieldnames = reader.fieldnames or []
+            if 'id' not in fieldnames:
+                raise ValueError(f"CSV 文件 {input_csv} 缺少 'id' 列")
+            has_pinyin = 'pinyin_initial' in fieldnames
             for row in reader:
                 items.append(row)
         print(f"✅ 成功读取 {len(items)} 个物品数据")
     except FileNotFoundError:
         print(f"❌ 找不到CSV文件: {input_csv}")
         sys.exit(1)
+
+    # 1.5 强制应用避坑列表（remove.csv）
+    if remove_csv is None and auto_remove:
+        candidate = Path(input_csv).with_name('remove.csv')
+        if candidate.is_file():
+            remove_csv = candidate
+            print(f"ℹ️ 自动使用同目录避坑列表: {remove_csv}")
+    if remove_csv:
+        remove_ids = load_remove_ids(remove_csv)
+        before = len(items)
+        items = [item for item in items if item['id'].strip() not in remove_ids]
+        print(f"✅ 已按 {remove_csv} 过滤 {before - len(items)} 个物品（剩余 {len(items)}）")
+        leaked = sorted({item['id'] for item in items} & remove_ids)
+        if leaked:
+            raise ValueError(f"避坑列表过滤后仍有残留物品: {', '.join(leaked[:20])}")
+
+    # 1.6 刷怪蛋检查：原版刷怪蛋均不可在生存模式获得，出现在数据包中通常说明过滤遗漏
+    leaked_eggs = sorted(item['id'] for item in items if item['id'].strip().endswith('_spawn_egg'))
+    if leaked_eggs and not allow_spawn_eggs:
+        raise ValueError(
+            f"数据包中仍包含 {len(leaked_eggs)} 个刷怪蛋，请检查 remove.csv 是否遗漏: "
+            f"{', '.join(leaked_eggs[:20])}（如确实需要保留，请加 --allow-spawn-eggs）"
+        )
 
     # 2. 创建数据包目录结构
     print("⏳ 正在创建数据包结构...")
@@ -327,13 +366,25 @@ def main():
     parser_datapack = subparsers.add_parser('datapack', help='生成最终数据包')
     parser_datapack.add_argument('input_csv', help='输入的CSV文件路径')
     parser_datapack.add_argument('output_dir', help='数据包输出目录')
+    parser_datapack.add_argument('-r', '--remove', metavar='REMOVE_CSV',
+                                 help='避坑列表CSV（默认自动使用输入CSV同目录的 remove.csv）')
+    parser_datapack.add_argument('--no-remove', action='store_true',
+                                 help='不应用 remove.csv 过滤')
+    parser_datapack.add_argument('--allow-spawn-eggs', action='store_true',
+                                 help='允许数据包中保留刷怪蛋（默认报错）')
 
     args = parser.parse_args()
 
     if args.command == 'csv':
         generate_csv(args.version, args.output_csv, base_dir=args.base)
     elif args.command == 'datapack':
-        generate_datapack(args.input_csv, args.output_dir)
+        generate_datapack(
+            args.input_csv,
+            args.output_dir,
+            remove_csv=args.remove,
+            auto_remove=not args.no_remove,
+            allow_spawn_eggs=args.allow_spawn_eggs,
+        )
 
 
 if __name__ == '__main__':

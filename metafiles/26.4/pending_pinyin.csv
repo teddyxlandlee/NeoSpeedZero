@@ -1,7 +1,6 @@
 alphabet,id,han_num,chinese_name,pinyin_initial
 O,oak_door,3,橡木门,X
 G,golden_horse_armor,3,金马铠,J
-S,sniffer_spawn_egg,6,嗅探兽刷怪蛋,
 C,chest_minecart,4,运输矿车,Y
 D,dark_oak_fence,6,深色橡木栅栏,S
 W,weathered_copper_chain,5,锈蚀的铜链,X
@@ -19,7 +18,6 @@ B,bamboo_mosaic,4,竹马赛克,Z
 G,gray_banner,4,灰色旗帜,H
 M,mangrove_leaves,4,红树树叶,H
 B,black_bed,3,黑色床,H
-P,pillager_spawn_egg,6,掠夺者刷怪蛋,
 P,pumpkin,2,南瓜,N
 T,trapped_chest,3,陷阱箱,X
 C,cinnabar_slab,4,朱砂台阶,Z
@@ -34,7 +32,6 @@ S,snort_pottery_sherd,6,嗅探纹样陶片,X
 C,chicken,3,生鸡肉,S
 B,birch_leaves,4,白桦树叶,B
 B,brick_slab,4,红砖台阶,H
-I,infested_chiseled_stone_bricks,6,虫蚀雕纹石砖,
 W,weathered_copper_bulb,5,锈蚀的铜灯,X
 O,oxidized_copper_chain,5,氧化的铜链,Y
 A,abandoned_camp_map,6,废弃营地地图,F
@@ -58,7 +55,6 @@ G,gray_bundle,5,灰色收纳袋,H
 L,lime_harness,5,黄绿色挽具,H
 M,music_disc_wait,4,音乐唱片,Y
 N,nautilus_shell,4,鹦鹉螺壳,Y
-H,happy_ghast_spawn_egg,7,快乐恶魂刷怪蛋,
 P,polished_tuff_wall,6,磨制凝灰岩墙,M
 P,polished_tuff_stairs,7,磨制凝灰岩楼梯,M
 B,buried_ancient_city_map,9,埋藏的远古城市地图,M
@@ -111,13 +107,11 @@ C,cyan_wool,4,青色羊毛,Q
 W,wither_skeleton_skull,6,凋灵骷髅头颅,D
 P,pitcher_pod,5,瓶子草荚果,P
 J,jungle_boat,4,丛林木船,C
-S,strider_spawn_egg,6,炽足兽刷怪蛋,
 P,podzol,3,灰化土,H
 W,waxed_oxidized_copper,7,涂蜡的氧化铜块,T
 S,spore_blossom,3,孢子花,B
 D,dark_prismarine,4,暗海晶石,A
 B,birch_sapling,4,白桦树苗,B
-S,salmon_spawn_egg,5,鲑鱼刷怪蛋,
 F,furnace,2,熔炉,R
 M,mossy_cobblestone_stairs,4,苔石楼梯,T
 N,nether_brick_fence,5,下界砖栅栏,X
@@ -156,8 +150,6 @@ F,fire_coral,3,火珊瑚,H
 S,soul_torch,4,灵魂火把,L
 D,dead_brain_coral_fan,8,失活的脑纹珊瑚扇,S
 N,netherite_boots,6,下界合金靴子,X
-L,light,4,光源方块,
-C,cod_spawn_egg,5,鳕鱼刷怪蛋,
 C,campfire,2,营火,Y
 L,large_amethyst_bud,5,大型紫晶芽,D
 M,magenta_concrete_slab,8,品红色混凝土台阶,P
@@ -166,10 +158,8 @@ P,pink_petals,5,粉红色花簇,F
 L,light_blue_dye,5,淡蓝色染料,D
 B,blackstone_stairs,4,黑石楼梯,H
 B,blue_bundle,5,蓝色收纳袋,L
-P,panda_spawn_egg,5,熊猫刷怪蛋,
 G,guster_banner_pattern,4,旗帜图案,Q
 P,polished_andesite,5,磨制安山岩,M
-F,frogspawn,3,青蛙卵,
 L,leather_helmet,4,皮革帽子,P
 E,enchanting_table,3,附魔台,F
 O,orange_concrete_slab,7,橙色混凝土台阶,C
@@ -177,7 +167,6 @@ A,activator_rail,4,激活铁轨,J
 F,field_masoned_banner_pattern,6,砖纹旗帜图案,Z
 C,cherry_fence,5,樱花木栅栏,Y
 F,flowering_azalea,7,盛开的杜鹃花丛,S
-O,ocelot_spawn_egg,5,豹猫刷怪蛋,
 D,diorite,3,闪长岩,S
 C,crimson_fence,5,绯红木栅栏,F
 M,mossy_cobblestone,2,苔石,T
@@ -186,7 +175,6 @@ L,lodestone,2,磁石,C
 D,dark_oak_trapdoor,7,深色橡木活板门,S
 G,green_stained_glass,6,绿色染色玻璃,L
 C,cobbled_deepslate_wall,6,深板岩圆石墙,S
-P,petrified_oak_slab,6,石化橡木台阶,
 L,lime_banner,5,黄绿色旗帜,H
 C,chainmail_boots,4,锁链靴子,S
 M,mushroom_stew,3,蘑菇煲,M
@@ -205,8 +193,6 @@ C,creaking_heart,4,嘎枝之心,G
 A,acacia_button,6,金合欢木按钮,J
 P,purple_glazed_terracotta,6,紫色带釉陶瓦,Z
 S,smooth_sandstone_stairs,6,平滑砂岩楼梯,P
-Z,zombified_piglin_spawn_egg,7,僵尸猪灵刷怪蛋,
-H,husk_spawn_egg,5,尸壳刷怪蛋,
 B,bamboo_sign,4,竹告示牌,Z
 L,leather_horse_armor,4,皮革马铠,P
 L,lime_concrete_slab,8,黄绿色混凝土台阶,H
@@ -224,16 +210,13 @@ S,salmon,3,生鲑鱼,S
 O,orange_wool_stairs,6,橙色羊毛楼梯,C
 D,deepslate_coal_ore,5,深层煤矿石,S
 L,light_blue_stained_glass_pane,8,淡蓝色染色玻璃板,D
-T,trader_llama_spawn_egg,7,行商羊驼刷怪蛋,
 R,resin_brick_wall,4,树脂砖墙,S
 G,grass_block,3,草方块,C
 P,poplar_trapdoor,5,杨木活板门,Y
 B,brush,2,刷子,S
 G,granite,3,花岗岩,H
 Y,yellow_stained_glass,6,黄色染色玻璃,H
-W,wither_skeleton_spawn_egg,7,凋灵骷髅刷怪蛋,
 B,blue_wool,4,蓝色羊毛,L
-C,chorus_plant,4,紫颂植株,
 P,piston,2,活塞,H
 B,bamboo_button,3,竹按钮,Z
 C,cherry_pressure_plate,6,樱花木压力板,Y
@@ -252,7 +235,6 @@ P,poplar_hanging_sign,8,悬挂式杨木告示牌,X
 W,waxed_lightning_rod,6,涂蜡的避雷针,T
 J,jungle_stairs,5,丛林木楼梯,C
 D,deepslate_diamond_ore,6,深层钻石矿石,S
-S,squid_spawn_egg,5,鱿鱼刷怪蛋,
 L,light_gray_candle,5,淡灰色蜡烛,D
 W,waxed_oxidized_copper_lantern,8,涂蜡的氧化铜灯笼,T
 W,waxed_weathered_chiseled_copper,9,涂蜡的锈蚀雕纹铜块,T
@@ -261,7 +243,6 @@ B,blue_banner,4,蓝色旗帜,L
 N,nether_gold_ore,5,下界金矿石,X
 N,netherite_spear,5,下界合金矛,X
 S,stripped_birch_wood,5,去皮白桦木,Q
-S,sulfur_cube_bucket,4,硫方怪桶,
 S,savanna_village_map,8,热带草原村庄地图,R
 P,pale_oak_chest_boat,7,苍白橡木运输船,C
 E,ender_eye,4,末影之眼,M
@@ -292,7 +273,6 @@ G,green_wool,4,绿色羊毛,L
 L,lime_candle,5,黄绿色蜡烛,H
 P,polished_deepslate_wall,6,磨制深板岩墙,M
 G,glass_bottle,3,玻璃瓶,B
-S,spider_spawn_egg,5,蜘蛛刷怪蛋,
 D,dead_tube_coral_fan,7,失活的管珊瑚扇,S
 S,saddle,1,鞍,A
 W,waxed_weathered_copper_trapdoor,9,涂蜡的锈蚀铜活板门,T
@@ -329,12 +309,9 @@ N,nether_bricks,4,下界砖块,X
 C,copper_chestplate,3,铜胸甲,T
 B,black_stained_glass,6,黑色染色玻璃,H
 A,archer_pottery_sherd,6,弓箭纹样陶片,G
-Z,zombie_nautilus_spawn_egg,8,僵尸鹦鹉螺刷怪蛋,
 B,bow,1,弓,G
-D,dolphin_spawn_egg,5,海豚刷怪蛋,
 D,danger_pottery_sherd,6,危机纹样陶片,W
 G,golden_spear,2,金矛,J
-P,piglin_brute_spawn_egg,7,猪灵蛮兵刷怪蛋,
 P,pink_bundle,6,粉红色收纳袋,F
 S,stripped_oak_wood,4,去皮橡木,Q
 S,stone_brick_stairs,4,石砖楼梯,S
@@ -346,7 +323,6 @@ B,birch_button,5,白桦木按钮,B
 O,oxidized_copper_lantern,6,氧化的铜灯笼,Y
 B,barrel,2,木桶,M
 G,gold_nugget,2,金粒,J
-T,turtle_spawn_egg,5,海龟刷怪蛋,
 G,golden_hoe,2,金锄,J
 D,dandelion,3,蒲公英,P
 J,jungle_chest_boat,6,丛林木运输船,C
@@ -367,7 +343,6 @@ C,copper_pickaxe,2,铜镐,T
 S,stripped_crimson_hyphae,6,去皮绯红菌核,Q
 B,blue_concrete_powder,7,蓝色混凝土粉末,L
 O,ocean_monument_map,6,海底神殿地图,H
-S,skeleton_spawn_egg,5,骷髅刷怪蛋,
 L,lectern,2,讲台,J
 G,green_harness,4,绿色挽具,L
 S,smooth_red_sandstone,5,平滑红砂岩,P
@@ -384,19 +359,15 @@ L,lever,2,拉杆,L
 P,polished_calcite_stairs,7,磨制方解石楼梯,
 G,gray_concrete_stairs,7,灰色混凝土楼梯,H
 G,gold_block,2,金块,J
-D,dirt_path,2,土径,
 C,cobblestone_wall,3,圆石墙,Y
 C,cherry_stairs,5,樱花木楼梯,Y
 W,waxed_copper_block,5,涂蜡的铜块,T
 B,black_wool,4,黑色羊毛,H
-S,shulker_spawn_egg,6,潜影贝刷怪蛋,
 C,chiseled_red_sandstone,5,雕纹红砂岩,D
-G,glow_squid_spawn_egg,7,发光鱿鱼刷怪蛋,
 D,diorite_slab,5,闪长岩台阶,S
 O,orange_cushion,4,橙色坐垫,C
 C,copper_bulb,2,铜灯,T
 S,shears,2,剪刀,J
-B,budding_amethyst,5,紫水晶母岩,
 W,waxed_exposed_copper_bulb,7,涂蜡的斑驳铜灯,T
 C,crimson_roots,4,绯红菌索,F
 I,ice_ball,2,冰球,
@@ -412,9 +383,7 @@ W,warped_slab,5,诡异木台阶,G
 W,waxed_exposed_cut_copper,9,涂蜡的斑驳切制铜块,T
 M,mourner_pottery_sherd,6,悲恸纹样陶片,B
 S,sheaf_pottery_sherd,6,麦捆纹样陶片,M
-E,end_portal_frame,7,末地传送门框架,
 W,waxed_exposed_copper,7,涂蜡的斑驳铜块,T
-J,jigsaw,4,拼图方块,
 G,ghast_tear,4,恶魂之泪,E
 S,stone_stairs,4,石头楼梯,S
 L,lime_concrete_powder,8,黄绿色混凝土粉末,H
@@ -432,10 +401,8 @@ O,orange_glazed_terracotta,6,橙色带釉陶瓦,C
 F,flint_and_steel,3,打火石,D
 F,filled_map,2,地图,D
 O,oak_slab,4,橡木台阶,X
-M,magma_cube_spawn_egg,6,岩浆怪刷怪蛋,
 D,dragon_breath,2,龙息,L
 B,blackstone_wall,3,黑石墙,H
-C,chicken_spawn_egg,4,鸡刷怪蛋,
 W,waxed_weathered_cut_copper_slab,10,涂蜡的锈蚀切制铜台阶,T
 P,poppy,3,虞美人,Y
 M,music_disc_5,4,音乐唱片,Y
@@ -446,7 +413,6 @@ F,flow_banner_pattern,4,旗帜图案,Q
 W,wooden_axe,2,木斧,M
 B,bone,2,骨头,G
 R,red_stained_glass_pane,7,红色染色玻璃板,H
-V,villager_spawn_egg,5,村民刷怪蛋,
 C,cherry_door,4,樱花木门,Y
 W,warped_trapdoor,6,诡异木活板门,G
 M,muddy_mangrove_roots,6,沾泥的红树根,Z
@@ -457,8 +423,6 @@ P,pumpkin_pie,3,南瓜派,N
 A,acacia_boat,5,金合欢木船,J
 C,closed_eyeblossom,6,闭合的眼眸花,B
 P,pale_oak_leaves,6,苍白橡树树叶,C
-S,slime_spawn_egg,6,史莱姆刷怪蛋,
-E,endermite_spawn_egg,6,末影螨刷怪蛋,
 P,pink_tulip,6,粉红色郁金香,F
 G,gray_stained_glass,6,灰色染色玻璃,H
 D,dried_kelp,3,干海带,G
@@ -490,7 +454,6 @@ W,warped_button,5,诡异木按钮,G
 T,tuff_stairs,5,凝灰岩楼梯,N
 P,packed_mud,2,泥坯,N
 B,brown_wool_slab,6,棕色羊毛台阶,Z
-W,wither_spawn_egg,5,凋灵刷怪蛋,
 F,furnace_minecart,4,动力矿车,D
 P,powder_snow_bucket,3,细雪桶,X
 C,cinnabar_brick_slab,5,朱砂砖台阶,Z
@@ -509,7 +472,6 @@ T,turtle_helmet,3,海龟壳,H
 G,green_dye,4,绿色染料,L
 P,paper,1,纸,Z
 I,iron_shovel,2,铁锹,T
-S,skeleton_horse_spawn_egg,6,骷髅马刷怪蛋,
 W,warped_stem,4,诡异菌柄,G
 B,birch_slab,5,白桦木台阶,B
 D,dark_oak_door,5,深色橡木门,S
@@ -517,12 +479,10 @@ W,warped_planks,4,诡异木板,G
 D,dead_bubble_coral_block,8,失活的气泡珊瑚块,S
 S,sculk_catalyst,5,幽匿催发体,Y
 T,tadpole_bucket,3,蝌蚪桶,K
-E,elder_guardian_spawn_egg,8,远古守卫者刷怪蛋,
 P,pale_moss_block,5,苍白苔藓块,C
 M,mossy_cobblestone_wall,3,苔石墙,T
 L,light_blue_concrete_slab,8,淡蓝色混凝土台阶,D
 E,exposed_cut_copper_slab,8,斑驳的切制铜台阶,B
-S,spawner,3,刷怪笼,
 B,blue_wool_slab,6,蓝色羊毛台阶,L
 M,music_disc_creator,4,音乐唱片,Y
 J,jungle_door,4,丛林木门,C
@@ -532,7 +492,6 @@ P,polished_sulfur_wall,5,磨制硫黄墙,M
 S,soul_campfire,4,灵魂营火,L
 S,stripped_cherry_log,6,去皮樱花原木,Q
 S,spruce_fence,5,云杉木栅栏,Y
-T,tadpole_spawn_egg,5,蝌蚪刷怪蛋,
 C,cherry_shelf,6,樱花木展示架,Y
 M,mangrove_slab,5,红树木台阶,H
 A,acacia_planks,5,金合欢木板,J
@@ -541,12 +500,10 @@ W,waxed_weathered_copper,7,涂蜡的锈蚀铜块,T
 P,purpur_pillar,3,紫珀柱,Z
 A,andesite_wall,4,安山岩墙,A
 W,wet_sponge,3,湿海绵,S
-P,phantom_spawn_egg,5,幻翼刷怪蛋,
 B,brown_mushroom,4,棕色蘑菇,Z
 M,mangrove_log,4,红树原木,H
 P,polished_sulfur,4,磨制硫黄,M
 C,copper_grate,3,铜格栅,T
-B,barrier,2,屏障,
 S,stripped_warped_stem,6,去皮诡异菌柄,Q
 W,waxed_copper_bulb,5,涂蜡的铜灯,T
 D,deepslate_iron_ore,5,深层铁矿石,S
@@ -557,14 +514,11 @@ G,gray_concrete_slab,7,灰色混凝土台阶,H
 G,green_banner,4,绿色旗帜,L
 Y,yellow_concrete,5,黄色混凝土,H
 P,purple_terracotta,4,紫色陶瓦,Z
-C,camel_husk_spawn_egg,7,骆驼尸壳刷怪蛋,
 P,poplar_door,3,杨木门,Y
-A,allay_spawn_egg,5,悦灵刷怪蛋,
 N,nether_sprouts,3,下界苗,X
 L,light_gray_concrete_stairs,8,淡灰色混凝土楼梯,D
 O,oak_fence_gate,5,橡木栅栏门,X
 E,exposed_copper_door,5,斑驳的铜门,B
-D,donkey_spawn_egg,4,驴刷怪蛋,
 B,brown_mushroom_block,6,棕色蘑菇方块,Z
 M,music_disc_pigstep,4,音乐唱片,Y
 W,warped_fence_gate,6,诡异木栅栏门,G
@@ -591,7 +545,6 @@ D,dark_oak_stairs,6,深色橡木楼梯,S
 T,tnt,3,TNT,T
 S,spruce_shelf,6,云杉木展示架,Y
 W,wheat,2,小麦,X
-I,iron_golem_spawn_egg,6,铁傀儡刷怪蛋,
 P,polished_basalt,5,磨制玄武岩,M
 L,lime_terracotta,5,黄绿色陶瓦,H
 D,dripstone_block,4,滴水石块,D
@@ -602,7 +555,6 @@ D,dark_oak_button,6,深色橡木按钮,S
 B,brewing_stand,3,酿造台,N
 A,allium,3,绒球葱,R
 D,deepslate_emerald_ore,7,深层绿宝石矿石,S
-E,evoker_spawn_egg,6,唤魔者刷怪蛋,
 M,mud_bricks,2,泥砖,N
 I,iron_chestplate,3,铁胸甲,T
 C,cooked_rabbit,3,熟兔肉,S
@@ -620,7 +572,6 @@ C,cobblestone,2,圆石,Y
 S,spruce_chest_boat,6,云杉木运输船,Y
 T,tuff_bricks,4,凝灰岩砖,N
 S,spruce_boat,4,云杉木船,Y
-B,bee_spawn_egg,5,蜜蜂刷怪蛋,
 C,cracked_nether_bricks,6,裂纹下界砖块,L
 D,dark_oak_leaves,6,深色橡树树叶,S
 S,snow_brick_wall,3,雪砖墙,
@@ -642,9 +593,7 @@ B,brown_banner,4,棕色旗帜,Z
 W,waxed_exposed_copper_chest,8,涂蜡的斑驳铜箱子,T
 T,tide_armor_trim_smithing_template,4,锻造模板,D
 L,light_gray_concrete,6,淡灰色混凝土,D
-P,piglin_spawn_egg,5,猪灵刷怪蛋,
 C,coal_ore,3,煤矿石,M
-N,nautilus_spawn_egg,6,鹦鹉螺刷怪蛋,
 S,sea_pickle,3,海泡菜,H
 A,axolotl_bucket,4,美西螈桶,M
 W,waxed_oxidized_copper_bars,8,涂蜡的氧化铜栏杆,T
@@ -658,7 +607,6 @@ D,dead_bubble_coral_fan,8,失活的气泡珊瑚扇,S
 S,spyglass,3,望远镜,W
 T,tube_coral,3,管珊瑚,G
 L,light_gray_bed,4,淡灰色床,D
-I,infested_mossy_stone_bricks,5,虫蚀苔石砖,
 F,firework_star,4,烟火之星,Y
 W,white_harness,4,白色挽具,B
 W,waxed_oxidized_copper_chest,8,涂蜡的氧化铜箱子,T
@@ -696,7 +644,6 @@ J,jungle_hanging_sign,9,悬挂式丛林木告示牌,X
 W,white_tulip,5,白色郁金香,B
 O,oxidized_cut_copper_slab,8,氧化的切制铜台阶,Y
 P,packed_ice,2,浮冰,F
-C,cave_spider_spawn_egg,7,洞穴蜘蛛刷怪蛋,
 R,rabbit_hide,3,兔子皮,T
 W,white_stained_glass,6,白色染色玻璃,B
 R,red_shrub,3,红灌木,H
@@ -715,7 +662,6 @@ N,netherite_upgrade_smithing_template,4,锻造模板,D
 D,diorite_wall,4,闪长岩墙,S
 Y,yellow_concrete_slab,7,黄色混凝土台阶,H
 O,oak_pressure_plate,5,橡木压力板,X
-H,horse_spawn_egg,4,马刷怪蛋,
 C,crossbow,1,弩,N
 W,warped_fungus_on_a_stick,5,诡异菌钓竿,G
 F,fern,1,蕨,J
@@ -727,7 +673,6 @@ Y,yellow_harness,4,黄色挽具,H
 S,small_dripleaf,5,小型垂滴叶,X
 H,hay_block,3,干草捆,G
 R,red_sandstone,3,红砂岩,H
-Z,zombie_horse_spawn_egg,6,僵尸马刷怪蛋,
 Y,yellow_carpet,4,黄色地毯,H
 P,polished_calcite_brick_slab,8,磨制方解石砖台阶,
 C,crafting_table,3,工作台,G
@@ -748,7 +693,6 @@ B,bamboo_door,2,竹门,Z
 D,deepslate_tiles,4,深板岩瓦,S
 O,obsidian,3,黑曜石,H
 D,dark_oak_shelf,7,深色橡木展示架,S
-B,bogged_spawn_egg,5,沼骸刷怪蛋,
 N,netherite_helmet,6,下界合金头盔,X
 R,red_nether_brick_slab,7,红色下界砖台阶,H
 W,waxed_weathered_cut_copper_stairs,10,涂蜡的锈蚀切制铜楼梯,T
@@ -769,7 +713,6 @@ W,warped_pressure_plate,6,诡异木压力板,G
 S,snow_brick_slab,4,雪砖台阶,
 P,piglin_head,4,猪灵的头,Z
 P,polished_blackstone_brick_stairs,7,磨制黑石砖楼梯,M
-P,pig_spawn_egg,4,猪刷怪蛋,
 J,jukebox,3,唱片机,C
 C,copper_ore,3,铜矿石,T
 O,orange_carpet,4,橙色地毯,C
@@ -778,12 +721,10 @@ D,diamond_ore,4,钻石矿石,Z
 R,red_nether_brick_wall,6,红色下界砖墙,H
 M,mangrove_door,4,红树木门,H
 S,snow,1,雪,X
-M,mooshroom_spawn_egg,5,哞菇刷怪蛋,
 G,golden_nautilus_armor,5,金鹦鹉螺铠,J
 O,open_eyeblossom,6,张开的眼眸花,Z
 S,sticky_piston,4,黏性活塞,N
 G,guster_pottery_sherd,6,旋风纹样陶片,X
-I,infested_deepslate,5,虫蚀深板岩,
 S,short_grass,3,矮草丛,A
 B,blue_stained_glass_pane,7,蓝色染色玻璃板,L
 W,wooden_sword,2,木剑,M
@@ -795,7 +736,6 @@ P,polished_blackstone_brick_wall,6,磨制黑石砖墙,M
 S,shulker_shell,3,潜影壳,Q
 D,dead_horn_coral,7,失活的鹿角珊瑚,S
 O,oxidized_copper_grate,6,氧化的铜格栅,Y
-R,repeating_command_block,7,循环型命令方块,
 N,nether_wart,3,下界疣,X
 L,loom,3,织布机,Z
 C,copper_sword,2,铜剑,T
@@ -805,7 +745,6 @@ B,blue_bed,3,蓝色床,L
 P,polished_cinnabar_slab,6,磨制朱砂台阶,M
 A,acacia_shelf,7,金合欢木展示架,J
 H,hopper_minecart,4,漏斗矿车,L
-C,cat_spawn_egg,4,猫刷怪蛋,
 M,music_disc_precipice,4,音乐唱片,Y
 P,polished_calcite,5,磨制方解石,
 W,white_dye,4,白色染料,B
@@ -825,7 +764,6 @@ J,jungle_sign,6,丛林木告示牌,C
 M,music_disc_mall,4,音乐唱片,Y
 A,acacia_door,5,金合欢木门,J
 A,acacia_sign,7,金合欢木告示牌,J
-D,debug_stick,3,调试棒,
 N,netherite_nautilus_armor,8,下界合金鹦鹉螺铠,X
 W,waxed_weathered_copper_chest,8,涂蜡的锈蚀铜箱子,T
 S,stripped_mangrove_wood,5,去皮红树木,Q
@@ -840,24 +778,18 @@ O,oak_stairs,4,橡木楼梯,X
 P,pointed_dripstone,4,滴水石锥,D
 R,raw_gold_block,3,粗金块,C
 C,chiseled_cinnabar,4,雕纹朱砂,D
-T,trial_spawner,5,试炼刷怪笼,
 C,cyan_candle,4,青色蜡烛,Q
 P,purple_wool_stairs,6,紫色羊毛楼梯,Z
 B,blue_harness,4,蓝色挽具,L
 G,gray_carpet,4,灰色地毯,H
 W,weathered_copper_door,5,锈蚀的铜门,X
-S,structure_block,4,结构方块,
 S,shroomlight,3,菌光体,J
 P,prize_pottery_sherd,6,珍宝纹样陶片,Z
 P,poplar_fence_gate,5,杨木栅栏门,Y
-C,chain_command_block,7,连锁型命令方块,
 P,polished_blackstone_brick_slab,7,磨制黑石砖台阶,M
-I,infested_stone_bricks,4,虫蚀石砖,
 W,waxed_exposed_copper_door,7,涂蜡的斑驳铜门,T
 M,magenta_carpet,5,品红色地毯,P
 C,copper_helmet,3,铜头盔,T
-R,ravager_spawn_egg,6,劫掠兽刷怪蛋,
-L,llama_spawn_egg,5,羊驼刷怪蛋,
 M,moss_block,3,苔藓块,T
 R,red_concrete_powder,7,红色混凝土粉末,H
 E,echo_shard,4,回响碎片,H
@@ -878,7 +810,6 @@ C,cherry_sapling,4,樱花树苗,Y
 S,smooth_sandstone,4,平滑砂岩,P
 G,gray_wool_stairs,6,灰色羊毛楼梯,H
 P,pale_oak_planks,6,苍白橡木木板,C
-C,camel_spawn_egg,5,骆驼刷怪蛋,
 B,brown_harness,4,棕色挽具,Z
 D,deepslate,3,深板岩,S
 P,prismarine_slab,5,海晶石台阶,H
@@ -899,8 +830,6 @@ D,dead_horn_coral_block,8,失活的鹿角珊瑚块,S
 B,birch_fence_gate,6,白桦木栅栏门,B
 L,light_blue_concrete,6,淡蓝色混凝土,D
 M,mangrove_sign,6,红树木告示牌,H
-W,wandering_trader_spawn_egg,7,流浪商人刷怪蛋,
-B,bedrock,2,基岩,
 S,stonecutter,3,切石机,Q
 M,mud_brick_wall,3,泥砖墙,N
 P,prismarine_stairs,5,海晶石楼梯,H
@@ -944,13 +873,10 @@ C,cobbled_deepslate_slab,7,深板岩圆石台阶,S
 A,acacia_fence_gate,7,金合欢木栅栏门,J
 O,orange_stained_glass,6,橙色染色玻璃,C
 C,cut_copper,4,切制铜块,Q
-S,sulfur_cube_spawn_egg,6,硫方怪刷怪蛋,L
 C,copper_nautilus_armor,5,铜鹦鹉螺铠,T
 P,polished_andesite_slab,7,磨制安山岩台阶,M
-F,frog_spawn_egg,5,青蛙刷怪蛋,
 M,music_disc_13,4,音乐唱片,Y
 L,light_gray_banner,5,淡灰色旗帜,D
-T,tropical_fish_spawn_egg,6,热带鱼刷怪蛋,
 O,orange_poplar_leaves,6,橙色杨树树叶,C
 N,netherite_leggings,6,下界合金护腿,X
 S,spruce_fence_gate,6,云杉木栅栏门,Y
@@ -973,7 +899,6 @@ W,white_concrete_stairs,7,白色混凝土楼梯,B
 D,deepslate_brick_slab,6,深板岩砖台阶,S
 D,dead_horn_coral_fan,8,失活的鹿角珊瑚扇,S
 A,anvil,2,铁砧,T
-T,test_instance_block,6,测试实例方块,
 C,chiseled_tuff_bricks,6,雕纹凝灰岩砖,D
 M,music_disc_flurry,4,音乐唱片,
 W,waxed_weathered_copper_bars,8,涂蜡的锈蚀铜栏杆,T
@@ -986,7 +911,6 @@ S,shield,2,盾牌,D
 C,cyan_bundle,5,青色收纳袋,Q
 P,polished_calcite_brick_stairs,8,磨制方解石砖楼梯,
 T,torchflower_seeds,5,火把花种子,H
-I,infested_cracked_stone_bricks,6,虫蚀裂纹石砖,
 C,composter,3,堆肥桶,D
 D,dead_brain_coral_block,8,失活的脑纹珊瑚块,S
 C,crimson_hanging_sign,9,悬挂式绯红木告示牌,X
@@ -1009,15 +933,10 @@ B,brown_stained_glass,6,棕色染色玻璃,Z
 S,stripped_jungle_wood,5,去皮丛林木,Q
 B,blue_terracotta,4,蓝色陶瓦,L
 M,magenta_banner,5,品红色旗帜,P
-S,snow_golem_spawn_egg,6,雪傀儡刷怪蛋,
-C,creeper_spawn_egg,6,苦力怕刷怪蛋,
 C,cherry_chest_boat,6,樱花木运输船,Y
 S,stone_bricks,2,石砖,S
 A,azalea_leaves,4,杜鹃树叶,D
-V,vault,2,宝库,
 B,brittle_ice,2,脆冰,
-B,blaze_spawn_egg,6,烈焰人刷怪蛋,
-S,structure_void,4,结构空位,
 G,glowstone,2,荧石,Y
 D,diamond_hoe,3,钻石锄,Z
 B,brown_terracotta,4,棕色陶瓦,Z
@@ -1027,9 +946,7 @@ I,iron_pickaxe,2,铁镐,T
 D,dark_oak_fence_gate,7,深色橡木栅栏门,S
 W,white_banner,4,白色旗帜,B
 D,dead_fire_coral_block,7,失活的火珊瑚块,S
-C,copper_golem_spawn_egg,6,铜傀儡刷怪蛋,
 O,oxidized_lightning_rod,6,氧化的避雷针,Y
-M,mule_spawn_egg,4,骡刷怪蛋,
 M,mangrove_button,5,红树木按钮,H
 B,black_harness,4,黑色挽具,H
 C,cocoa_beans,3,可可豆,K
@@ -1049,10 +966,8 @@ F,fletching_table,3,制箭台,Z
 G,gray_dye,4,灰色染料,H
 S,stone_brick_slab,4,石砖台阶,S
 W,waxed_chiseled_copper,7,涂蜡的雕纹铜块,T
-V,vindicator_spawn_egg,6,卫道士刷怪蛋,
 P,purple_harness,4,紫色挽具,Z
 T,tropical_fish_bucket,4,热带鱼桶,R
-P,parrot_spawn_egg,5,鹦鹉刷怪蛋,
 N,netherite_scrap,6,下界合金碎片,X
 D,diamond_sword,3,钻石剑,Z
 W,weathered_cut_copper_stairs,8,锈蚀的切制铜楼梯,X
@@ -1073,7 +988,6 @@ S,smooth_basalt,5,平滑玄武岩,P
 G,green_shulker_box,5,绿色潜影盒,L
 G,gray_wool,4,灰色羊毛,H
 G,green_carpet,4,绿色地毯,L
-E,ender_dragon_spawn_egg,6,末影龙刷怪蛋,
 W,white_wool,4,白色羊毛,B
 D,deepslate_bricks,4,深板岩砖,S
 N,nether_wart_block,4,下界疣块,X
@@ -1088,17 +1002,14 @@ M,magenta_concrete_stairs,8,品红色混凝土楼梯,P
 C,chiseled_quartz_block,5,雕纹石英块,D
 G,golden_helmet,3,金头盔,J
 W,warped_roots,4,诡异菌索,G
-R,rabbit_spawn_egg,5,兔子刷怪蛋,
 E,ender_chest,3,末影箱,M
 M,minecart,2,矿车,K
 O,oak_hanging_sign,8,悬挂式橡木告示牌,X
 C,cut_copper_slab,5,切制铜台阶,Q
 B,bricks,3,红砖块,H
 B,baked_potato,4,烤马铃薯,K
-A,axolotl_spawn_egg,6,美西螈刷怪蛋,
 E,emerald,3,绿宝石,L
 G,green_bed,3,绿色床,L
-F,farmland,2,耕地,
 S,sugar,1,糖,T
 C,cherry_wood,3,樱花木,Y
 C,cod,3,生鳕鱼,S
@@ -1140,7 +1051,6 @@ G,glow_item_frame,7,荧光物品展示框,Y
 C,cyan_concrete_slab,7,青色混凝土台阶,Q
 S,stone_brick_wall,3,石砖墙,S
 M,magenta_bundle,6,品红色收纳袋,P
-G,guardian_spawn_egg,6,守卫者刷怪蛋,
 R,red_poplar_leaves,6,红色杨树树叶,H
 M,music_disc_blocks,4,音乐唱片,Y
 B,brain_coral_block,5,脑纹珊瑚块,N
@@ -1175,7 +1085,6 @@ V,vine,2,藤蔓,T
 L,light_gray_wool_slab,7,淡灰色羊毛台阶,D
 L,lime_carpet,5,黄绿色地毯,H
 S,smooth_quartz_stairs,6,平滑石英楼梯,P
-P,parched_spawn_egg,5,焦骸刷怪蛋,
 P,pale_oak_slab,6,苍白橡木台阶,C
 C,copper_shovel,2,铜锹,T
 P,pink_wool,5,粉红色羊毛,F
@@ -1184,7 +1093,6 @@ S,stripped_poplar_wood,4,去皮杨木,Q
 J,jungle_button,5,丛林木按钮,C
 G,gilded_blackstone,4,镶金黑石,X
 F,flowering_azalea_leaves,7,盛开的杜鹃树叶,S
-P,pufferfish_spawn_egg,5,河豚刷怪蛋,
 L,leather_leggings,4,皮革裤子,P
 P,purpur_slab,4,紫珀台阶,Z
 S,stripped_crimson_stem,6,去皮绯红菌柄,Q
@@ -1198,7 +1106,6 @@ R,red_mushroom_block,6,红色蘑菇方块,H
 O,oak_button,4,橡木按钮,X
 L,light_blue_carpet,5,淡蓝色地毯,D
 C,coal_block,3,煤炭块,M
-F,fox_spawn_egg,5,狐狸刷怪蛋,
 P,purple_carpet,4,紫色地毯,Z
 N,netherite_ingot,5,下界合金锭,X
 B,bamboo_fence_gate,4,竹栅栏门,Z
@@ -1209,7 +1116,6 @@ B,brown_concrete_stairs,7,棕色混凝土楼梯,Z
 B,black_concrete_slab,7,黑色混凝土台阶,H
 S,sponge,2,海绵,H
 M,magenta_stained_glass,7,品红色染色玻璃,P
-W,witch_spawn_egg,5,女巫刷怪蛋,
 A,andesite_stairs,5,安山岩楼梯,A
 S,small_amethyst_bud,5,小型紫晶芽,X
 O,oxidized_copper_bars,6,氧化的铜栏杆,Y
@@ -1265,15 +1171,12 @@ P,purple_cushion,4,紫色坐垫,Z
 G,glistering_melon_slice,6,闪烁的西瓜片,S
 J,jack_o_lantern,3,南瓜灯,N
 W,wind_charge,2,风弹,F
-S,silverfish_spawn_egg,5,蠹虫刷怪蛋,
 N,netherite_pickaxe,5,下界合金镐,X
 S,snowy_village_map,6,雪原村庄地图,X
 W,warped_stairs,5,诡异木楼梯,G
 P,purple_shulker_box,5,紫色潜影盒,Z
 C,cyan_glazed_terracotta,6,青色带釉陶瓦,Q
 B,brown_candle,4,棕色蜡烛,Z
-A,air,2,空气,
-P,polar_bear_spawn_egg,6,北极熊刷怪蛋,
 J,jungle_shelf,6,丛林木展示架,C
 D,dark_prismarine_slab,6,暗海晶石台阶,A
 P,prismarine_brick_stairs,6,海晶石砖楼梯,H
@@ -1282,7 +1185,6 @@ M,magenta_terracotta,5,品红色陶瓦,P
 M,mushroom_stem,3,蘑菇柄,M
 R,red_concrete_slab,7,红色混凝土台阶,H
 C,crimson_nylium,4,绯红菌岩,F
-K,knowledge_book,4,知识之书,
 R,redstone_torch,4,红石火把,H
 C,chiseled_nether_bricks,6,雕纹下界砖块,D
 M,magenta_wool_stairs,7,品红色羊毛楼梯,P
@@ -1292,7 +1194,6 @@ M,magma_cream,3,岩浆膏,Y
 E,exposed_chiseled_copper,7,斑驳的雕纹铜块,B
 B,bucket,2,铁桶,T
 T,tube_coral_block,4,管珊瑚块,G
-F,frostbite_spawn_egg,5,冻尸刷怪蛋,
 L,light_gray_bundle,6,淡灰色收纳袋,D
 C,crimson_stairs,5,绯红木楼梯,F
 M,music_disc_otherside,4,音乐唱片,Y
@@ -1315,9 +1216,7 @@ Y,yellow_cushion,4,黄色坐垫,H
 D,dead_tube_coral_block,7,失活的管珊瑚块,S
 S,spruce_pressure_plate,6,云杉木压力板,Y
 S,smooth_quartz,5,平滑石英块,P
-B,breeze_spawn_egg,6,旋风人刷怪蛋,
 N,netherite_axe,5,下界合金斧,X
-W,warden_spawn_egg,6,监守者刷怪蛋,
 B,birch_planks,4,白桦木板,B
 H,horn_coral_fan,5,鹿角珊瑚扇,L
 G,gray_concrete_powder,7,灰色混凝土粉末,H
@@ -1337,15 +1236,12 @@ B,brown_stained_glass_pane,7,棕色染色玻璃板,Z
 C,cherry_button,5,樱花木按钮,Y
 P,packed_ice_brick_stairs,5,浮冰砖楼梯,
 L,lime_wool_slab,7,黄绿色羊毛台阶,H
-I,infested_cobblestone,4,虫蚀圆石,
 B,black_candle,4,黑色蜡烛,H
-S,stray_spawn_egg,6,流浪者刷怪蛋,
 B,birch_sign,6,白桦木告示牌,B
 L,lime_wool,5,黄绿色羊毛,H
 C,charcoal,2,木炭,M
 P,pink_concrete,6,粉红色混凝土,F
 P,polished_granite,5,磨制花岗岩,M
-S,sheep_spawn_egg,5,绵羊刷怪蛋,
 S,sandstone_wall,3,砂岩墙,S
 A,armor_stand,3,盔甲架,K
 A,azalea,4,杜鹃花丛,D
@@ -1361,19 +1257,16 @@ O,oxidized_copper_bulb,5,氧化的铜灯,Y
 G,gold_ingot,2,金锭,J
 R,rabbit,3,生兔肉,S
 Y,yellow_concrete_powder,7,黄色混凝土粉末,H
-G,ghast_spawn_egg,5,恶魂刷怪蛋,
 P,polished_tuff_slab,7,磨制凝灰岩台阶,M
 W,white_wool_stairs,6,白色羊毛楼梯,B
 R,raw_iron_block,3,粗铁块,C
 Y,yellow_bed,3,黄色床,H
 I,iron_ore,3,铁矿石,T
-C,command_block_minecart,6,命令方块矿车,
 P,pale_oak_shelf,7,苍白橡木展示架,C
 W,white_wool_slab,6,白色羊毛台阶,B
 E,exposed_cut_copper_stairs,8,斑驳的切制铜楼梯,B
 C,crimson_button,5,绯红木按钮,F
 P,pale_moss_carpet,6,苍白覆地苔藓,C
-A,armadillo_spawn_egg,5,犰狳刷怪蛋,
 P,poplar_boat,3,杨木船,Y
 S,sulfur_wall,3,硫黄墙,L
 B,bundle,3,收纳袋,S
@@ -1388,7 +1281,6 @@ C,chiseled_deepslate,5,雕纹深板岩,D
 P,polished_granite_stairs,7,磨制花岗岩楼梯,M
 S,sandstone,2,砂岩,S
 R,rabbit_foot,3,兔子脚,T
-D,drowned_spawn_egg,5,溺尸刷怪蛋,
 M,music_disc_mellohi,4,音乐唱片,Y
 B,brown_bed,3,棕色床,Z
 P,phantom_membrane,3,幻翼膜,H
@@ -1402,7 +1294,6 @@ D,diamond_helmet,4,钻石头盔,Z
 P,pink_concrete_stairs,8,粉红色混凝土楼梯,F
 G,grindstone,2,砂轮,S
 I,iron_ingot,2,铁锭,T
-Z,zombie_spawn_egg,5,僵尸刷怪蛋,
 W,white_carpet,4,白色地毯,B
 G,golden_pickaxe,2,金镐,J
 C,chipped_anvil,5,开裂的铁砧,K
@@ -1416,10 +1307,8 @@ E,eye_armor_trim_smithing_template,4,锻造模板,D
 I,ice,1,冰,B
 W,wooden_spear,2,木矛,M
 J,jungle_leaves,4,丛林树叶,C
-P,player_head,4,玩家的头,
 P,purple_dye,4,紫色染料,Z
 J,jungle_wood,3,丛林木,C
-I,infested_stone,4,虫蚀石头,
 W,waxed_weathered_copper_golem_statue,9,涂蜡的锈蚀铜傀儡像,T
 C,copper_leggings,3,铜护腿,T
 C,copper_chest,3,铜箱子,T
@@ -1446,7 +1335,6 @@ R,resin_brick_slab,5,树脂砖台阶,S
 S,suspicious_gravel,5,可疑的沙砾,K
 B,big_dripleaf,5,大型垂滴叶,D
 C,chiseled_bookshelf,4,雕纹书架,D
-C,cow_spawn_egg,4,牛刷怪蛋,
 C,cactus,3,仙人掌,X
 G,glass,2,玻璃,B
 L,light_gray_glazed_terracotta,7,淡灰色带釉陶瓦,D
@@ -1464,7 +1352,6 @@ O,orange_dye,4,橙色染料,C
 S,stone_pressure_plate,5,石头压力板,S
 M,music_disc_11,4,音乐唱片,Y
 P,purple_concrete_stairs,7,紫色混凝土楼梯,Z
-R,reinforced_deepslate,5,强化深板岩,
 P,pink_dye,5,粉红色染料,F
 H,heartbreak_pottery_sherd,6,心碎纹样陶片,X
 W,warped_wart_block,4,诡异疣块,G
@@ -1495,7 +1382,6 @@ R,red_nether_bricks,6,红色下界砖块,H
 W,weathered_lightning_rod,6,锈蚀的避雷针,X
 Y,yellow_wool_slab,6,黄色羊毛台阶,H
 L,lime_bed,4,黄绿色床,H
-Z,zombie_villager_spawn_egg,7,僵尸村民刷怪蛋,
 R,red_carpet,4,红色地毯,H
 C,cyan_stained_glass,6,青色染色玻璃,Q
 T,trial_key,4,试炼钥匙,S
@@ -1509,13 +1395,11 @@ R,red_concrete_stairs,7,红色混凝土楼梯,H
 I,ink_sac,2,墨囊,M
 P,polished_andesite_stairs,7,磨制安山岩楼梯,M
 S,spruce_door,4,云杉木门,Y
-G,goat_spawn_egg,5,山羊刷怪蛋,
 L,lead,2,拴绳,S
 P,purple_candle,4,紫色蜡烛,Z
 P,pale_oak_boat,5,苍白橡木船,C
 P,polished_blackstone_wall,5,磨制黑石墙,M
 O,orange_banner,4,橙色旗帜,C
-E,enderman_spawn_egg,6,末影人刷怪蛋,
 I,iron_helmet,3,铁头盔,T
 O,oak_planks,4,橡木木板,X
 P,pink_carpet,5,粉红色地毯,F
@@ -1534,7 +1418,6 @@ S,smooth_red_sandstone_stairs,7,平滑红砂岩楼梯,P
 F,flower_pot,2,花盆,H
 B,buried_mineshaft_map,9,埋藏的废弃矿井地图,M
 S,seagrass,2,海草,H
-Z,zoglin_spawn_egg,8,僵尸疣猪兽刷怪蛋,
 J,jungle_sapling,4,丛林树苗,C
 S,stripped_acacia_log,7,去皮金合欢原木,Q
 R,red_nether_brick_stairs,7,红色下界砖楼梯,H
@@ -1548,7 +1431,6 @@ B,buried_trial_chambers_map,9,埋藏的试炼密室地图,M
 P,purple_stained_glass_pane,7,紫色染色玻璃板,Z
 L,light_blue_bed,4,淡蓝色床,D
 I,iron_hoe,2,铁锄,T
-C,command_block,4,命令方块,
 S,sulfur_stairs,4,硫黄楼梯,L
 I,iron_block,2,铁块,T
 G,green_candle,4,绿色蜡烛,L
@@ -1558,7 +1440,6 @@ S,sandstone_stairs,4,砂岩楼梯,S
 M,mangrove_stairs,5,红树木楼梯,H
 S,scrape_pottery_sherd,6,刮削纹样陶片,G
 P,poplar_shelf,5,杨木展示架,Y
-C,creaking_spawn_egg,5,嘎枝刷怪蛋,
 S,stone_pickaxe,2,石镐,S
 C,cobblestone_stairs,4,圆石楼梯,Y
 P,peony,2,牡丹,M
@@ -1589,7 +1470,6 @@ S,stripped_warped_hyphae,6,去皮诡异菌核,Q
 A,acacia_leaves,5,金合欢树叶,J
 M,mangrove_hanging_sign,9,悬挂式红树木告示牌,X
 G,glowstone_dust,3,荧石粉,Y
-W,wolf_spawn_egg,4,狼刷怪蛋,
 E,ender_pearl,4,末影珍珠,M
 Y,yellow_banner,4,黄色旗帜,H
 O,observer,3,侦测器,Z
@@ -1614,8 +1494,6 @@ W,wooden_shovel,2,木锹,M
 L,light_blue_bundle,6,淡蓝色收纳袋,D
 B,blackstone_slab,4,黑石台阶,H
 M,mud_brick_stairs,4,泥砖楼梯,N
-H,hoglin_spawn_egg,6,疣猪兽刷怪蛋,
-T,test_block,4,测试方块,
 P,packed_ice_bricks,3,浮冰砖,
 B,blue_concrete_stairs,7,蓝色混凝土楼梯,L
 S,stick,2,木棍,M
@@ -1650,12 +1528,10 @@ N,netherrack,3,下界岩,X
 B,bamboo_fence,3,竹栅栏,Z
 G,gold_ore,3,金矿石,J
 W,waxed_exposed_cut_copper_slab,10,涂蜡的斑驳切制铜台阶,T
-B,bat_spawn_egg,5,蝙蝠刷怪蛋,
 L,light_gray_terracotta,5,淡灰色陶瓦,D
 C,cyan_shulker_box,5,青色潜影盒,Q
 S,sulfur_brick_slab,5,硫黄砖台阶,L
 C,cyan_cushion,4,青色坐垫,Q
-V,vex_spawn_egg,5,恼鬼刷怪蛋,
 P,polished_diorite,5,磨制闪长岩,M
 Q,quartz_stairs,4,石英楼梯,S
 P,pink_cushion,5,粉红色坐垫,F
